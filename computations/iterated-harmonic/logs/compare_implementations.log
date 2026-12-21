@@ -1,0 +1,38 @@
+== 1. PY vs C ==
+p=5: k <= 3000000: 17 bad k, PY == C: True
+p=13: k <= 3000000: 9 bad k, PY == C: True
+p=17: k <= 3000000: 9 bad k, PY == C: True
+p=23: k <= 3000000: 7 bad k, PY == C: True
+p=41: k <= 3000000: 7 bad k, PY == C: True
+
+== 2. EX Part A (all k <= 20000) vs C ==
+p=5: 11 bad k, EX == C: True
+p=13: 5 bad k, EX == C: True
+p=17: 5 bad k, EX == C: True
+p=23: 5 bad k, EX == C: True
+p=41: 3 bad k, EX == C: True
+
+== 3. EX Part B (targeted exact k <= 400000) vs C ==
+p=5: 15 exact targets, largest k = 375000; TGT == C bad list on k <= 400000: True
+p=13: 9 exact targets, largest k = 369096; TGT == C bad list on k <= 400000: True
+p=17: 7 exact targets, largest k = 83232; TGT == C bad list on k <= 400000: True
+p=23: 7 exact targets, largest k = 279312; TGT == C bad list on k <= 400000: True
+p=41: 5 exact targets, largest k = 68880; TGT == C bad list on k <= 400000: True
+
+== 4. EX Part C (exact h2(n), 2 <= n <= 300) vs predicted silent ranges ==
+p=5: exact h2 silent runs [(2, 3)] ; prediction clipped [(2, 3)] ; equal: True
+p=13: exact h2 silent runs [(2, 11)] ; prediction clipped [(2, 11)] ; equal: True
+p=17: exact h2 silent runs [(2, 15)] ; prediction clipped [(2, 15)] ; equal: True
+p=23: exact h2 silent runs [(2, 21)] ; prediction clipped [(2, 21)] ; equal: True
+p=41: exact h2 silent runs [(2, 39)] ; prediction clipped [(2, 39)] ; equal: True
+
+== 5. silent ranges re-derived from closed form, residues from the EXACT log ==
+p=5: (A0, alpha, beta) = (3, 13, 15); 35 ranges; closed form == results.json: True
+p=13: (A0, alpha, beta) = (141, 167, 143); 4 ranges; closed form == results.json: True
+p=17: (A0, alpha, beta) = (5, 209, 85); 2 ranges; closed form == results.json: True
+p=23: (A0, alpha, beta) = (129, 336, 322); 2 ranges; closed form == results.json: True
+p=41: (A0, alpha, beta) = (53, 1242, 492); 2 ranges; closed form == results.json: True
+
+values compared: PY-vs-C 49 bad k; EX-A-vs-C 29; EX-B-vs-C 43
+
+ALL AGREE
