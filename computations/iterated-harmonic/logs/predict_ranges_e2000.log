@@ -1,0 +1,39 @@
+== 1. residue tables from the direct scans (bad_terms_c_p*.log) ==
+p | scan limit | #bad k | A0 = r(p-1) | alpha = r(p(p-1)) | beta = r(p^2-1) | v of (A0,alpha,beta) terms | alpha constant for a=1..amax | beta constant for a=0..bmax | largest k tested
+5 | 100000000 | 21 | 3 | 13 | 15 | -2,-2,-1 | a=1..10 | a=0..9 | 46875000
+13 | 100000000 | 13 | 141 | 167 | 143 | -2,-2,-1 | a=1..6 | a=0..5 | 62377224
+17 | 100000000 | 11 | 5 | 209 | 85 | -2,-2,-1 | a=1..5 | a=0..4 | 24054048
+23 | 100000000 | 9 | 129 | 336 | 322 | -2,-2,-1 | a=1..4 | a=0..3 | 6424176
+41 | 100000000 | 7 | 53 | 1242 | 492 | -2,-2,-1 | a=1..3 | a=0..2 | 2824080
+
+== 3a. test: prediction vs silent ranges from the actual bad terms (k <= scan limit) ==
+p=5: direct silent ranges (n<=100000000): [(1, 4), (2500, 3000)]  prediction agrees: True
+p=13: direct silent ranges (n<=100000000): [(1, 12)]  prediction agrees: True
+p=17: direct silent ranges (n<=100000000): [(1, 16)]  prediction agrees: True
+p=23: direct silent ranges (n<=100000000): [(1, 22)]  prediction agrees: True
+p=41: direct silent ranges (n<=100000000): [(1, 40)]  prediction agrees: True
+
+== 3b. test: prediction vs per-n direct coverage (coverage_direct.log, n <= 3e6) ==
+p=5: direct SILENT runs in [2,3000000]: [(2, 3), (2500, 2999)]  prediction agrees: True
+p=13: direct SILENT runs in [2,3000000]: [(2, 11)]  prediction agrees: True
+p=17: direct SILENT runs in [2,3000000]: [(2, 15)]  prediction agrees: True
+p=23: direct SILENT runs in [2,3000000]: [(2, 21)]  prediction agrees: True
+p=41: direct SILENT runs in [2,3000000]: [(2, 39)]  prediction agrees: True
+
+== 2. predicted silent ranges [start, end), n < 10^300 (extrapolation, NOT a theorem) ==
+p=5: 230 ranges (first is the trivial [1, p-1))
+p=13: 22 ranges (first is the trivial [1, p-1))
+p=17: 12 ranges (first is the trivial [1, p-1))
+p=23: 6 ranges (first is the trivial [1, p-1))
+p=41: 2 ranges (first is the trivial [1, p-1))
+
+== 4. n in [2, 10^EXP) settled by none of the primes in the set (limit 10^2000) ==
+set [5, 13]: 4 unsettled ranges, as half-open [start, end); first n >= 4 unsettled = 152563039000... (1507 digits, ~1.52563e1506)
+   [2, 4)
+   [152563039000... (1507 digits, ~1.52563e1506), 183075646800... (1507 digits, ~1.83075e1506))
+   [314712354827... (1521 digits, ~3.14712e1520), 338920997506... (1521 digits, ~3.38920e1520))
+   [965009853577... (1695 digits, ~9.65009e1694), 243792367428... (1696 digits, ~2.43792e1695))
+set [5, 13, 17]: 1 unsettled ranges, as half-open [start, end); first n >= 4 unsettled = None
+   [2, 4)
+
+wrote results_unsettled_e2000.json
