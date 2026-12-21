@@ -1,0 +1,8 @@
+block found True X (X a HOLE (X E_v2 (X P X (X E_v3 E_v2) (X (X a (X (X a (X b (X N E_v4 (X X X (X N E_v4) c) (X (X N E_v4) c))) (X E_v5 (X P X (X (X N E_v5) E_v5) (X b (X N E_v4 (X X X (X N E_v4) c) (X (X N E_v4) c))))) E_v6) E_v7) (X E_v8 (X P X (X E_v9 E_v8) (X (X (X X X (X X X N N) a) b (X c E_v10) E_v11) E_v12))) E_v13) E_v14))) E_v15) E_v16
+seg 3 horizon 90 generalised dag 63
+seg 4 horizon 90 generalised dag 63
+seg 5 horizon 90 generalised dag 63
+same skeleton across segments: True
+schematic path ok: True
+frame after transition is unit-skeleton instance: False
+v1 = W(...)? False

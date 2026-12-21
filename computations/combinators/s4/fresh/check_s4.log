@@ -1,0 +1,16 @@
+PASS U   (plain trees) F[v1:=W(y1;..),v_i:=w_i] w28 ->+ C[F[shifted] b'] by the 22-digit unit  b' has 87679 leaves
+PASS S0  Sigma is a frame instance of the skeleton; only v27, v28 contain pattern variables
+PASS S1  exactly one pattern variable of Sigma does not occur in v27  r = z24; 23 variables in v27
+PASS T   Sigma ->+ C[Fr] (112 digits): Fr is a frame, Fr.v1 = W(NP; ...), e4..e9 = Fr.v4..v9 = c4..c9
+PASS T'  Fr.v27 = Sigma.v27[theta'] for a substitution theta' on the v27 variables
+PASS T"  NP[theta'] = Fr.v1 and vars(NP) within vars(Sigma.v27)
+PASS B   U a b c ->+ C[E6] (1308 digits) and E6 = Sigma[theta_6]
+PASS B'  NP[theta_6] is a W-nest whose e4..e9 are c4..c9 at every level  depth 6
+PASS R*  registers after peeling nest6 three times are determined by its top three levels (computed)
+PASS C   F(R*, v27:=Sigma.v27, v28:=q) ->+ C[Sigma[r:=q]] (66 digits), schematic in q and the v27 variables
+PASS K0  E_6 ->+ C[E_7] (266 digits); E_7 = Sigma[theta_7]; theta_7 = theta' theta_6 on v27; NP[theta_7] nest depth 7 over nest6
+PASS K1  E_7 ->+ C[E_8] (288 digits); E_8 = Sigma[theta_8]; theta_8 = theta' theta_7 on v27; NP[theta_8] nest depth 8 over nest6
+PASS K2  E_8 ->+ C[E_9] (310 digits); E_9 = Sigma[theta_9]; theta_9 = theta' theta_8 on v27; NP[theta_9] nest depth 9 over nest6
+PASS K3  E_9 ->+ C[E_10] (332 digits); E_10 = Sigma[theta_10]; theta_10 = theta' theta_9 on v27; NP[theta_10] nest depth 10 over nest6
+PASS K4  E_10 ->+ C[E_11] (354 digits); E_11 = Sigma[theta_11]; theta_11 = theta' theta_10 on v27; NP[theta_11] nest depth 11 over nest6
+ALL PASS

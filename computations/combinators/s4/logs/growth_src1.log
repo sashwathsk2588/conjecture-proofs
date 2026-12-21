@@ -1,0 +1,5 @@
+steps: 1390755, nodes 5000000, memo entries 1390755 max recursion depth reached: 294809; depth at abort: 294809 
+steps: 5563188, nodes 20000000, memo entries 5563188 max recursion depth reached: 1179439; depth at abort: 1179433 
+steps: 22252943, nodes 80000000, memo entries 22252943 max recursion depth reached: 4718070; depth at abort: 4718070 
+steps: 89011983, nodes 320000000, memo entries 89011983 max recursion depth reached: 18872738; depth at abort: 18872738 
+steps: 166897605, nodes 600000000, memo entries 166897605 max recursion depth reached: 35386660; depth at abort: 35386657 

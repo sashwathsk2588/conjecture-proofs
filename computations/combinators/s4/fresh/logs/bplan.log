@@ -1,0 +1,14 @@
+segments starts [124, 236, 370, 526, 704, 904, 1126, 1370, 1636, 1924, 2234, 2566]
+nest_{k+1} = W(nest_k; ...) for k=3..10: True
+transition digits (len 112) equal for k in [3, 4, 5, 6, 7, 8, 9, 10, 11]
+Sigma dag 2305 vars 24
+Sigma registers containing vars: [27, 28]
+L-T: lands on F-frame True  v1 is W-layer True  e4..e9 = frame v4..v9: True  frame v4..v9 = Sigma v4..v9: True
+   NP vars ['z1', 'z10', 'z11', 'z12', 'z13', 'z14', 'z15', 'z16', 'z17', 'z18', 'z19', 'z2', 'z20', 'z21', 'z3', 'z4', 'z5', 'z6', 'z7', 'z8', 'z9']  NP theta_k == nest_k: True
+   Fr.v27 instance of Sigma.v27: True
+   NP theta' == Fr.v1 : True
+   theta_{k+1} = theta' theta_k on v27 vars: True
+   vars not in v27: ['z24']
+frame with v1 = nest_3: registers v1..v26 identical for k in [6, 7, 8, 9, 10, 11] True  to end [66, 66, 66, 66, 66, 66]
+L-C: (66 digits) result instance of Sigma: True  identity on v27 vars: True
+   rest var -> [('z24', True)]

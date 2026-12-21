@@ -1,0 +1,6 @@
+trans digit 50 changed             caught: FAIL exception NotFrame
+trans last digit changed           caught: FAIL exception NotFrame
+lc_tail digit 30 changed           caught: FAIL exception NotFrame
+base digit 700 changed             caught: FAIL exception NotFrame
+Sigma leaf c -> b                  caught: FAIL S0  Sigma = F(c1..c26, v27, v28) with c1..c26 closed
+rule with x,y swapped in contractum caught: FAIL exception NotFrame

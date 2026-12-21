@@ -1,0 +1,31 @@
+[124, 236, 370, 526, 704, 904, 1126, 1370, 1636, 1924]
+unit 0 instance True
+unit 1 instance True
+unit 2 instance True
+unit 3 instance True
+unit 4 instance True
+unit 5 instance False
+block found True X (X a HOLE (X E_v2 (X P X (X E_v3 E_v2) (X (X a (X (X a (X b (X N E_v4 (X X X (X N E_v4) c) (X (X N E_v4) c))) (X E_v5 (X P X (X (X N E_v5) E_v5) (X b (X N E_v4 (X X X (X N E_v4) c) (X (X N E_v4) c))))) E_v6) E_v7) (X E_v8 (X P X (X E_v9 E_v8) (X (X (X X X (X X X N N) a) b (X c E_v10) E_v11) E_v12))) E_v13) E_v14))) E_v15) E_v16
+seg 4 units matched 5 first unit depth 50
+  nest depth of v1 at first unit: 4  base dag 33 last unit v1 base equal? 
+  base == v28 of some earlier frame? []
+  base shows: X (X (X X X (X X X N N) a) b (X c (X P X (X (X N (X (X X X (X X X N N) a) b)) c) (X (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))) (X (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c)))) (X P X (X (X N (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))) (X (X N (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X b (X N (X (X X X (X X X N N) a) b) (X X X)))))))))
+seg 5 units matched 6 first unit depth 50
+  nest depth of v1 at first unit: 5  base dag 33 last unit v1 base equal? 
+  base == v28 of some earlier frame? []
+  base shows: X (X (X X X (X X X N N) a) b (X c (X P X (X (X N (X (X X X (X X X N N) a) b)) c) (X (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))) (X (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c)))) (X P X (X (X N (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))) (X (X N (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X a (X b (X N (X (X X X (X X X N N) a) b) (X X X (X N (X (X X X (X X X N N) a) b)) c) (X (X N (X (X X X (X X X N N) a) b)) c))))) (X b (X N (X (X X X (X X X N N) a) b) (X X X)))))))))
+seg 3 first-unit dag of v2,v3,v10..v28: [560, 561, 560, 560, 592, 594, 747, 752, 812, 814, 815, 814, 814, 846, 848, 1039, 1044, 1104, 1139, 1139, 1138]
+   v4..v9 dags [8, 15, 18, 24, 26, 27]
+seg 4 first-unit dag of v2,v3,v10..v28: [814, 815, 814, 814, 846, 848, 1039, 1044, 1104, 1106, 1107, 1106, 1106, 1138, 1140, 1369, 1374, 1434, 1469, 1469, 1468]
+   v4..v9 dags [8, 15, 18, 24, 26, 27]
+seg 5 first-unit dag of v2,v3,v10..v28: [1106, 1107, 1106, 1106, 1138, 1140, 1369, 1374, 1434, 1436, 1437, 1436, 1436, 1468, 1470, 1737, 1742, 1802, 1837, 1837, 1836]
+   v4..v9 dags [8, 15, 18, 24, 26, 27]
+----
+seg 3 end-of-loop v28 W-peel depth 0
+  next v1 levels equal to end-frame values: [[], [], [], []]
+  next v1 levels contained-in relation to end v28: [False, False, False, False]
+  next-seg first frame F contains F of units: [1, 2, 3]
+seg 4 end-of-loop v28 W-peel depth 0
+  next v1 levels equal to end-frame values: [[], [], [], [], []]
+  next v1 levels contained-in relation to end v28: [False, False, False, False, False]
+  next-seg first frame F contains F of units: [1, 2, 3, 4]

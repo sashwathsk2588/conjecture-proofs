@@ -1,4 +1,5 @@
 import ConjectureProofs.Combinators.S3
+import ConjectureProofs.Combinators.S4.Main
 
 /-!
 # Sole combinatory calculi: acceptance check
@@ -39,3 +40,46 @@ example : ¬ Terminating Step3 := S3_not_terminating
 /-- info: 'SoleCombinator.S3_not_terminating' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms S3_not_terminating
+
+/-! ## `S₄` -/
+
+/-- The rule is `X x y z w v → z (x w v) (y w v)`, as in Figure 1 of Nakano and Iwami (arXiv:2406.14305). -/
+example (x y z w v : Term) : Step4 (X ⬝ x ⬝ y ⬝ z ⬝ w ⬝ v) (z ⬝ (x ⬝ w ⬝ v) ⬝ (y ⬝ w ⬝ v)) :=
+  Step4.root x y z w v
+
+/-- The witness written out: `U X X X` with `U = X X P N V`, `P = X X X`, `N = X P X`, `V = X X X N N`;
+26 leaves. -/
+example : U ⬝ X ⬝ X ⬝ X =
+    X ⬝ X ⬝ (X ⬝ X ⬝ X) ⬝ (X ⬝ (X ⬝ X ⬝ X) ⬝ X) ⬝
+      (X ⬝ X ⬝ X ⬝ (X ⬝ (X ⬝ X ⬝ X) ⬝ X) ⬝ (X ⬝ (X ⬝ X ⬝ X) ⬝ X)) ⬝ X ⬝ X ⬝ X := rfl
+
+/-- `U X X X` is not strongly normalising. -/
+example : ¬ Acc (fun t' t => Step4 t t') (U ⬝ X ⬝ X ⬝ X) := S4_not_acc
+
+/-- An infinite reduction sequence starts at `U X X X`. -/
+example : ∃ f : ℕ → Term, f 0 = U ⬝ X ⬝ X ⬝ X ∧ ∀ n, Step4 (f n) (f (n + 1)) := S4_infinite_reduction
+
+/-- `S₄` is not terminating. -/
+example : ¬ Terminating Step4 := S4_not_terminating
+
+/-- info: 'SoleCombinator.S4_not_acc' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4_not_acc
+
+/-- info: 'SoleCombinator.S4_infinite_reduction' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4_infinite_reduction
+
+/-- info: 'SoleCombinator.S4_not_terminating' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4_not_terminating
+
+/-! The two certificate checkers are proved sound without `Classical.choice`. -/
+
+/-- info: 'SoleCombinator.S4.Cert.sound' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4.Cert.sound
+
+/-- info: 'SoleCombinator.S4.ICert.sound' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4.ICert.sound

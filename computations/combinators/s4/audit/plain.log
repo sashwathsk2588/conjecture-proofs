@@ -1,0 +1,8 @@
+PASS G1  t5 x y z -> x (b y z) (t4 y z)  (one root step)
+PASS G2  N u y z -> u (P y z) (X y z)
+PASS G3  P u y z -> u (X y z) (X y z)
+PASS G0  U X X X has 26 leaves and spells the claimed term
+PASS U   (plain trees, own code) 22-digit unit gives F(shifted) b'  b' 87679 leaves
+PASS ENG engine.nf agrees with plain-tree nf on random terms  4000/4000
+PASS ENG plain-tree replay of base agrees with DAG replay digit by digit  first 12 digits
+ALL PASS

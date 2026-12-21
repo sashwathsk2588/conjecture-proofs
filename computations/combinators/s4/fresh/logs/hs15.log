@@ -1,0 +1,7 @@
+nf counts {1: 1, 2: 1, 3: 2, 4: 5, 5: 14, 6: 41, 7: 125, 8: 393, 9: 1265, 10: 4147, 11: 13798, 12: 46476, 13: 158170, 14: 543050}
+N 15 spines 310760 headdiv 5
+896 X X X (X X X) X X X X X X X X X
+990 X X X (X X X) X X X X X X X (X X)
+860 X X X (X X X) X X X X X X (X X) X
+670 X X X (X X X) X X X X X (X X) X X
+894 X X X (X X X) (X X X) X X X X X X

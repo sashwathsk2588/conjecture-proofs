@@ -1,0 +1,66 @@
+PASS F   skeleton F is X with exactly 4 arguments (so F v28 is a frame)
+PASS F   skeleton variables are exactly v1..v27  []
+PASS W   wrapper variables are exactly HOLE, E_v2..E_v16
+PASS U   (DAG engine) unit maps F(W(y1;..),w2..w27) w28 ->+ C[F(shifted) b']  graph steps 50; b' has 87679 leaves; w28 in b': True
+PASS S   Sigma leaves are X,a,b,c and z-variables; z-variables only as leaves  24 z-vars; DAG 3713 nodes; tree leaves 1.174e+64
+PASS S0  Sigma = F(c1..c26, v27, v28) with c1..c26 closed
+PASS S1  exactly one z-variable outside Sigma.v27  r=['z24'], |V27|=23
+     Sigma.v28 variables: ['z1', 'z10', 'z11', 'z12', 'z13', 'z14', 'z15', 'z16', 'z17', 'z18', 'z19', 'z2', 'z20', 'z21', 'z22', 'z23', 'z24', 'z3', 'z4', 'z5', 'z6', 'z7', 'z8', 'z9']
+PASS T1  Sigma ->+ C[Fr] (112 digits, 279 graph steps); Fr skeleton frame, Fr.v4..v9 = c4..c9
+PASS T2  Fr.v1 = W(NP; ...) with e4..e9 = c4..c9
+PASS T3  Fr.v27 = Sigma.v27 theta' (theta' on V27)
+PASS T4  vars(NP) within V27 and NP theta' = Fr.v1  vars(NP)=21; theta' ranges use r: True
+     Fr registers equal to Sigma constants: [4, 5, 6, 7, 8, 9]
+PASS B0  U X X X is the 26-leaf term of the claim
+PASS B   U a b c ->* nf(U a b) c (2 steps) ->+ C[E6] (1308 digits, 3177 graph steps), E6 = Sigma theta6
+PASS B'  NP theta6 = nest6 has W-depth 6 with e4..e9 = c4..c9 at all levels  depth 6
+PASS C   F(R*, Sigma.v27) q ->+ C[Sigma[r:=q]] (66 digits, 150 graph steps)
+PASS C'  lc_tail is exactly 3 units
+PASS K*  author segments[k] == trans + unit*(k-2) + lc_tail for k=6..10
+PASS K0  E_6 ->+ C[E_7] [author 266 digits]: T gives Fr theta_6; 4 units give F(R*,..); C gives Sigma theta_7; theta_7 = theta' theta_6 on V27; theta(r) = Z'; depth 7 over nest6  0.0s, DAG 4745 nodes
+PASS K1  E_7 ->+ C[E_8] [author 288 digits]: T gives Fr theta_7; 5 units give F(R*,..); C gives Sigma theta_8; theta_8 = theta' theta_7 on V27; theta(r) = Z'; depth 8 over nest6  0.0s, DAG 5573 nodes
+PASS K2  E_8 ->+ C[E_9] [author 310 digits]: T gives Fr theta_8; 6 units give F(R*,..); C gives Sigma theta_9; theta_9 = theta' theta_8 on V27; theta(r) = Z'; depth 9 over nest6  0.0s, DAG 6461 nodes
+PASS K3  E_9 ->+ C[E_10] [author 332 digits]: T gives Fr theta_9; 7 units give F(R*,..); C gives Sigma theta_10; theta_10 = theta' theta_9 on V27; theta(r) = Z'; depth 10 over nest6  0.0s, DAG 7409 nodes
+PASS K4  E_10 ->+ C[E_11] [author 354 digits]: T gives Fr theta_10; 8 units give F(R*,..); C gives Sigma theta_11; theta_11 = theta' theta_10 on V27; theta(r) = Z'; depth 11 over nest6  0.0s, DAG 8417 nodes
+PASS K5  E_11 ->+ C[E_12] [own 376 digits]: T gives Fr theta_11; 9 units give F(R*,..); C gives Sigma theta_12; theta_12 = theta' theta_11 on V27; theta(r) = Z'; depth 12 over nest6  0.0s, DAG 9485 nodes
+PASS K6  E_12 ->+ C[E_13] [own 398 digits]: T gives Fr theta_12; 10 units give F(R*,..); C gives Sigma theta_13; theta_13 = theta' theta_12 on V27; theta(r) = Z'; depth 13 over nest6  0.0s, DAG 10613 nodes
+PASS K7  E_13 ->+ C[E_14] [own 420 digits]: T gives Fr theta_13; 11 units give F(R*,..); C gives Sigma theta_14; theta_14 = theta' theta_13 on V27; theta(r) = Z'; depth 14 over nest6  0.0s, DAG 11801 nodes
+PASS K8  E_14 ->+ C[E_15] [own 442 digits]: T gives Fr theta_14; 12 units give F(R*,..); C gives Sigma theta_15; theta_15 = theta' theta_14 on V27; theta(r) = Z'; depth 15 over nest6  0.0s, DAG 13049 nodes
+PASS K9  E_15 ->+ C[E_16] [own 464 digits]: T gives Fr theta_15; 13 units give F(R*,..); C gives Sigma theta_16; theta_16 = theta' theta_15 on V27; theta(r) = Z'; depth 16 over nest6  0.0s, DAG 14357 nodes
+PASS K10  E_16 ->+ C[E_17] [own 486 digits]: T gives Fr theta_16; 14 units give F(R*,..); C gives Sigma theta_17; theta_17 = theta' theta_16 on V27; theta(r) = Z'; depth 17 over nest6  0.0s, DAG 15725 nodes
+PASS K11  E_17 ->+ C[E_18] [own 508 digits]: T gives Fr theta_17; 15 units give F(R*,..); C gives Sigma theta_18; theta_18 = theta' theta_17 on V27; theta(r) = Z'; depth 18 over nest6  0.0s, DAG 17153 nodes
+PASS K12  E_18 ->+ C[E_19] [own 530 digits]: T gives Fr theta_18; 16 units give F(R*,..); C gives Sigma theta_19; theta_19 = theta' theta_18 on V27; theta(r) = Z'; depth 19 over nest6  0.0s, DAG 18641 nodes
+PASS K13  E_19 ->+ C[E_20] [own 552 digits]: T gives Fr theta_19; 17 units give F(R*,..); C gives Sigma theta_20; theta_20 = theta' theta_19 on V27; theta(r) = Z'; depth 20 over nest6  0.0s, DAG 20189 nodes
+PASS K14  E_20 ->+ C[E_21] [own 574 digits]: T gives Fr theta_20; 18 units give F(R*,..); C gives Sigma theta_21; theta_21 = theta' theta_20 on V27; theta(r) = Z'; depth 21 over nest6  0.0s, DAG 21797 nodes
+PASS K15  E_21 ->+ C[E_22] [own 596 digits]: T gives Fr theta_21; 19 units give F(R*,..); C gives Sigma theta_22; theta_22 = theta' theta_21 on V27; theta(r) = Z'; depth 22 over nest6  0.0s, DAG 23465 nodes
+PASS K16  E_22 ->+ C[E_23] [own 618 digits]: T gives Fr theta_22; 20 units give F(R*,..); C gives Sigma theta_23; theta_23 = theta' theta_22 on V27; theta(r) = Z'; depth 23 over nest6  0.0s, DAG 25193 nodes
+PASS K17  E_23 ->+ C[E_24] [own 640 digits]: T gives Fr theta_23; 21 units give F(R*,..); C gives Sigma theta_24; theta_24 = theta' theta_23 on V27; theta(r) = Z'; depth 24 over nest6  0.0s, DAG 26981 nodes
+PASS K18  E_24 ->+ C[E_25] [own 662 digits]: T gives Fr theta_24; 22 units give F(R*,..); C gives Sigma theta_25; theta_25 = theta' theta_24 on V27; theta(r) = Z'; depth 25 over nest6  0.0s, DAG 28829 nodes
+PASS K19  E_25 ->+ C[E_26] [own 684 digits]: T gives Fr theta_25; 23 units give F(R*,..); C gives Sigma theta_26; theta_26 = theta' theta_25 on V27; theta(r) = Z'; depth 26 over nest6  0.0s, DAG 30737 nodes
+PASS K20  E_26 ->+ C[E_27] [own 706 digits]: T gives Fr theta_26; 24 units give F(R*,..); C gives Sigma theta_27; theta_27 = theta' theta_26 on V27; theta(r) = Z'; depth 27 over nest6  0.0s, DAG 32705 nodes
+PASS K21  E_27 ->+ C[E_28] [own 728 digits]: T gives Fr theta_27; 25 units give F(R*,..); C gives Sigma theta_28; theta_28 = theta' theta_27 on V27; theta(r) = Z'; depth 28 over nest6  0.0s, DAG 34733 nodes
+PASS K22  E_28 ->+ C[E_29] [own 750 digits]: T gives Fr theta_28; 26 units give F(R*,..); C gives Sigma theta_29; theta_29 = theta' theta_28 on V27; theta(r) = Z'; depth 29 over nest6  0.0s, DAG 36821 nodes
+PASS K23  E_29 ->+ C[E_30] [own 772 digits]: T gives Fr theta_29; 27 units give F(R*,..); C gives Sigma theta_30; theta_30 = theta' theta_29 on V27; theta(r) = Z'; depth 30 over nest6  0.0s, DAG 38969 nodes
+PASS K24  E_30 ->+ C[E_31] [own 794 digits]: T gives Fr theta_30; 28 units give F(R*,..); C gives Sigma theta_31; theta_31 = theta' theta_30 on V27; theta(r) = Z'; depth 31 over nest6  0.0s, DAG 41177 nodes
+PASS K25  E_31 ->+ C[E_32] [own 816 digits]: T gives Fr theta_31; 29 units give F(R*,..); C gives Sigma theta_32; theta_32 = theta' theta_31 on V27; theta(r) = Z'; depth 32 over nest6  0.0s, DAG 43445 nodes
+PASS K26  E_32 ->+ C[E_33] [own 838 digits]: T gives Fr theta_32; 30 units give F(R*,..); C gives Sigma theta_33; theta_33 = theta' theta_32 on V27; theta(r) = Z'; depth 33 over nest6  0.0s, DAG 45773 nodes
+PASS K27  E_33 ->+ C[E_34] [own 860 digits]: T gives Fr theta_33; 31 units give F(R*,..); C gives Sigma theta_34; theta_34 = theta' theta_33 on V27; theta(r) = Z'; depth 34 over nest6  0.0s, DAG 48161 nodes
+PASS K28  E_34 ->+ C[E_35] [own 882 digits]: T gives Fr theta_34; 32 units give F(R*,..); C gives Sigma theta_35; theta_35 = theta' theta_34 on V27; theta(r) = Z'; depth 35 over nest6  0.0s, DAG 50609 nodes
+PASS K29  E_35 ->+ C[E_36] [own 904 digits]: T gives Fr theta_35; 33 units give F(R*,..); C gives Sigma theta_36; theta_36 = theta' theta_35 on V27; theta(r) = Z'; depth 36 over nest6  0.0s, DAG 53117 nodes
+PASS K30  E_36 ->+ C[E_37] [own 926 digits]: T gives Fr theta_36; 34 units give F(R*,..); C gives Sigma theta_37; theta_37 = theta' theta_36 on V27; theta(r) = Z'; depth 37 over nest6  0.0s, DAG 55685 nodes
+PASS K31  E_37 ->+ C[E_38] [own 948 digits]: T gives Fr theta_37; 35 units give F(R*,..); C gives Sigma theta_38; theta_38 = theta' theta_37 on V27; theta(r) = Z'; depth 38 over nest6  0.0s, DAG 58313 nodes
+PASS K32  E_38 ->+ C[E_39] [own 970 digits]: T gives Fr theta_38; 36 units give F(R*,..); C gives Sigma theta_39; theta_39 = theta' theta_38 on V27; theta(r) = Z'; depth 39 over nest6  0.0s, DAG 61001 nodes
+PASS K33  E_39 ->+ C[E_40] [own 992 digits]: T gives Fr theta_39; 37 units give F(R*,..); C gives Sigma theta_40; theta_40 = theta' theta_39 on V27; theta(r) = Z'; depth 40 over nest6  0.0s, DAG 63749 nodes
+PASS K34  E_40 ->+ C[E_41] [own 1014 digits]: T gives Fr theta_40; 38 units give F(R*,..); C gives Sigma theta_41; theta_41 = theta' theta_40 on V27; theta(r) = Z'; depth 41 over nest6  0.0s, DAG 66557 nodes
+PASS K35  E_41 ->+ C[E_42] [own 1036 digits]: T gives Fr theta_41; 39 units give F(R*,..); C gives Sigma theta_42; theta_42 = theta' theta_41 on V27; theta(r) = Z'; depth 42 over nest6  0.0s, DAG 69425 nodes
+PASS K36  E_42 ->+ C[E_43] [own 1058 digits]: T gives Fr theta_42; 40 units give F(R*,..); C gives Sigma theta_43; theta_43 = theta' theta_42 on V27; theta(r) = Z'; depth 43 over nest6  0.0s, DAG 72353 nodes
+PASS K37  E_43 ->+ C[E_44] [own 1080 digits]: T gives Fr theta_43; 41 units give F(R*,..); C gives Sigma theta_44; theta_44 = theta' theta_43 on V27; theta(r) = Z'; depth 44 over nest6  0.0s, DAG 75341 nodes
+PASS K38  E_44 ->+ C[E_45] [own 1102 digits]: T gives Fr theta_44; 42 units give F(R*,..); C gives Sigma theta_45; theta_45 = theta' theta_44 on V27; theta(r) = Z'; depth 45 over nest6  0.0s, DAG 78389 nodes
+PASS K39  E_45 ->+ C[E_46] [own 1124 digits]: T gives Fr theta_45; 43 units give F(R*,..); C gives Sigma theta_46; theta_46 = theta' theta_45 on V27; theta(r) = Z'; depth 46 over nest6  0.0s, DAG 81497 nodes
+PASS K40  E_46 ->+ C[E_47] [own 1146 digits]: T gives Fr theta_46; 44 units give F(R*,..); C gives Sigma theta_47; theta_47 = theta' theta_46 on V27; theta(r) = Z'; depth 47 over nest6  0.0s, DAG 84665 nodes
+PASS K41  E_47 ->+ C[E_48] [own 1168 digits]: T gives Fr theta_47; 45 units give F(R*,..); C gives Sigma theta_48; theta_48 = theta' theta_47 on V27; theta(r) = Z'; depth 48 over nest6  0.0s, DAG 87893 nodes
+PASS K42  E_48 ->+ C[E_49] [own 1190 digits]: T gives Fr theta_48; 46 units give F(R*,..); C gives Sigma theta_49; theta_49 = theta' theta_48 on V27; theta(r) = Z'; depth 49 over nest6  0.0s, DAG 91181 nodes
+PASS K43  E_49 ->+ C[E_50] [own 1212 digits]: T gives Fr theta_49; 47 units give F(R*,..); C gives Sigma theta_50; theta_50 = theta' theta_49 on V27; theta(r) = Z'; depth 50 over nest6  0.0s, DAG 94529 nodes
+PASS K44  E_50 ->+ C[E_51] [own 1234 digits]: T gives Fr theta_50; 48 units give F(R*,..); C gives Sigma theta_51; theta_51 = theta' theta_50 on V27; theta(r) = Z'; depth 51 over nest6  0.0s, DAG 97937 nodes
+total graph steps 48300; time 0.8s
+ALL PASS

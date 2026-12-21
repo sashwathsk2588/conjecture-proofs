@@ -1,0 +1,17 @@
+  [subterm leaves 3] steps 0 nodes 3 nf: tree 3 dag 3 spine 2
+  [subterm leaves 3] steps 0 nodes 3 nf: tree 3 dag 3 spine 2
+  [subterm leaves 6] steps 0 nodes 4 nf: tree 6 dag 4 spine 3
+  [subterm leaves 3] steps 0 nodes 4 nf: tree 3 dag 3 spine 2
+  [subterm leaves 9] steps 0 nodes 5 nf: tree 9 dag 5 spine 4
+  [subterm leaves 10] steps 1 nodes 9 nf: tree 13 dag 7 spine 4
+  [subterm leaves 11] steps 2 nodes 13 nf: tree 19 dag 9 spine 4
+  [subterm leaves 12] steps 3 nodes 19 nf: tree 27 dag 13 spine 4
+  [subterm leaves 13] steps 6 nodes 32 nf: tree 79 dag 20 spine 4
+  [subterm leaves 14] steps 17 nodes 77 nf: tree 2264 dag 48 spine 4
+  [subterm] -> NODES (steps 166897604 nodes 600000000)
+term: ((((((((((XX)X)((XX)X))((XX)X))X)X)X)X)X)X)
+leaves: 15
+outcome: UNDECIDED
+steps: 166897604, nodes 600000000, memo entries 166897604
+undecided reason: NODES limit
+nodes 600000000 memo 166897604 time 45.3s

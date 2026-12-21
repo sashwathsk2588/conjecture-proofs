@@ -1,0 +1,15 @@
+  S4 size  2: pairs         1, distinct normal forms        1, largest nf so far 2, loops 0, over budget 0,   0.0s
+  S4 size  3: pairs         2, distinct normal forms        2, largest nf so far 3, loops 0, over budget 0,   0.0s
+  S4 size  4: pairs         5, distinct normal forms        5, largest nf so far 4, loops 0, over budget 0,   0.0s
+  S4 size  5: pairs        14, distinct normal forms       14, largest nf so far 5, loops 0, over budget 0,   0.0s
+  S4 size  6: pairs        42, distinct normal forms       42, largest nf so far 7, loops 0, over budget 0,   0.0s
+  S4 size  7: pairs       132, distinct normal forms      132, largest nf so far 9, loops 0, over budget 0,   0.0s
+  S4 size  8: pairs       429, distinct normal forms      429, largest nf so far 11, loops 0, over budget 0,   0.0s
+  S4 size  9: pairs      1430, distinct normal forms     1429, largest nf so far 15, loops 0, over budget 0,   0.0s
+  S4 size 10: pairs      4860, distinct normal forms     4856, largest nf so far 23, loops 0, over budget 0,   0.0s
+  S4 size 11: pairs     16782, distinct normal forms    16766, largest nf so far 33, loops 0, over budget 0,   0.0s
+  S4 size 12: pairs     58710, distinct normal forms    58649, largest nf so far 79, loops 0, over budget 0,   0.0s
+  S4 size 13: pairs    207644, distinct normal forms   207420, largest nf so far 2264, loops 0, over budget 0,   0.1s
+S4 first loops: []
+S4 first over-budget: []
+python3 ../nf_search.py 13 200000 2>&1  0.15s user 0.01s system 99% cpu 0.167 total

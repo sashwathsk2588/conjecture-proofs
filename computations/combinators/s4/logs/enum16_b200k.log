@@ -1,0 +1,16 @@
+size  2: pairs 1 distinct_nf 1 largest_nf_leaves 2 | terms normalising 1 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 2 memo 0 0.0s
+size  3: pairs 2 distinct_nf 2 largest_nf_leaves 3 | terms normalising 2 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 4 memo 0 0.0s
+size  4: pairs 5 distinct_nf 5 largest_nf_leaves 4 | terms normalising 5 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 9 memo 0 0.0s
+size  5: pairs 14 distinct_nf 14 largest_nf_leaves 5 | terms normalising 14 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 23 memo 0 0.0s
+size  6: pairs 42 distinct_nf 42 largest_nf_leaves 7 | terms normalising 42 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 65 memo 1 0.0s
+size  7: pairs 132 distinct_nf 132 largest_nf_leaves 9 | terms normalising 132 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 196 memo 6 0.0s
+size  8: pairs 429 distinct_nf 429 largest_nf_leaves 11 | terms normalising 429 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 620 memo 26 0.0s
+size  9: pairs 1430 distinct_nf 1429 largest_nf_leaves 15 | terms normalising 1430 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 2026 memo 105 0.0s
+size 10: pairs 4860 distinct_nf 4856 largest_nf_leaves 23 | terms normalising 4862 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 6790 memo 408 0.0s
+size 11: pairs 16782 distinct_nf 16766 largest_nf_leaves 33 | terms normalising 16796 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 23201 memo 1554 0.0s
+size 12: pairs 58710 distinct_nf 58649 largest_nf_leaves 79 | terms normalising 58786 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 80531 memo 5869 0.0s
+size 13: pairs 207644 distinct_nf 207420 largest_nf_leaves 2264 | terms normalising 208012 loop 0 over_budget 0 other 0 | pairs loop 0 bud 0 other 0 | nodes 283142 memo 22118 0.1s
+size 14: pairs 741234 distinct_nf 740399 largest_nf_leaves 2491 | terms normalising 742899 loop 0 over_budget 1 other 0 | pairs loop 0 bud 1 other 0 | nodes 1725431 memo 283293 0.3s
+size 15: pairs 2667154 distinct_nf 2664029 largest_nf_leaves 974952 | terms normalising 2674433 loop 0 over_budget 5 other 0 | pairs loop 0 bud 5 other 0 | nodes 7745802 memo 1471825 0.6s
+size 16: pairs 9663675 distinct_nf 9652008 largest_nf_leaves 16843522 | terms normalising 9694780 loop 0 over_budget 49 other 0 | pairs loop 0 bud 47 other 0 | nodes 48840162 memo 11583237 2.3s
+./s4 enum 16 200000 logs/enum16_b200k 500000000 120000000  2.01s user 0.37s system 99% cpu 2.393 total

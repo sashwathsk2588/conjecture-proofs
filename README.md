@@ -41,12 +41,60 @@ calculus; Zenodo has no record; no repository on GitHub claims a result on this 
 about the family `Sₙ x y₁ … yₙ z → x z (y₁ z) … (yₙ z)` of Curry and Feys, a different set of combinators that shares the
 name; its `S₃` is not the rule above. This is a limited search, not a proof that nobody has done it.
 
-**Not done.** `S₄ x y z w v → z (x w v) (y w v)`, the other open case, is not settled here.
+`S₄`, the other open case, is settled in the next section.
 
 `computations/combinators/s3/` has the written proof (`PROOF.md`) and the scripts that check each step by plain rewriting
 and that search all terms with at most 17 leaves. Each of those reaches a normal form; since the rule is orthogonal and
 non-erasing, the classical conservation theorem (weak normalisation implies strong) then says none has an infinite reduction,
 so the smallest witness has between 18 and 26 leaves. That bound is computed and rests on a theorem not formalised here.
+
+## Smullyan's combinator `S₄` is not terminating
+
+This is the second of the two combinators that Nakano and Iwami leave with "unknown termination".
+
+**Result.** The rule
+
+    S₄ x y z w v  →  z (x w v) (y w v)
+
+is not terminating. With `P = X X X`, `N = X P X`, `V = X X X N N` and `U = X X P N V`, the 26-leaf term `U X X X` has an
+infinite reduction.
+
+| File (`ConjectureProofs/Combinators/`) | Content |
+|---|---|
+| `S4/Main.lean` | The terms `P`, `N`, `V`, `U`. `S4_not_acc`: `U X X X` is not strongly normalising. `S4_infinite_reduction`: an infinite reduction sequence starts at `U X X X`. `S4_not_terminating` |
+| `S4/Invariant.lean` | The invariant and the induction: every term satisfying it reduces, in one or more steps, to a term containing another that satisfies it |
+| `S4/LemmaB.lean`, `LemmaT.lean`, `LemmaU.lean`, `LemmaC.lean` | The four finite reductions the invariant argument uses, each read off a certificate |
+| `S4/Store.lean`, `Claims.lean`, `InstEq.lean` | Shared terms, the two certificate checkers, and the proofs that the checkers are sound |
+| `S4/Data/` | Generated: one store of 21,378 shared nodes and the certificates, each accepted by the kernel (`decide +kernel`) |
+| `Check.lean` | Restates the results independently and guards their axioms |
+
+**Why it is so much longer than `S₃`.** The proof has the same shape (a family of terms, each reducing to a term that
+contains the next), but the family has no short description. Its members are instances of one fixed pattern with 24 free
+positions; the pattern has about `10⁶⁴` leaves written out as a tree, and a few thousand nodes when equal subterms are
+shared. One cycle is three reductions of 112, `22·(k−2)` and 66 recorded redex choices on the shared form, where `k` is
+the depth of a nest that grows by one each cycle; the witness reaches the first member after two steps and 1,308 more
+choices. (One choice rewrites a shared node and everything under it, so it stands for many rewrite steps: the 112
+expand to 264 uses of the rule in the certificate, and far more on the unshared tree.) Lean does not trust those
+computations: each is a certificate (a list of claims "this node reduces to that node", each justified by a use of the
+rule, by congruence, by transitivity, or by taking a subterm of an earlier result), a checker written in Lean accepts it
+by kernel evaluation, and the
+checker is proved sound against the definition of `Step4` on ordinary, unshared terms. So the final theorems are about
+plain terms and depend on nothing but the three standard axioms.
+
+**How it was found and checked before Lean.** `computations/combinators/s4/` has the search that left this term undecided
+(`README.md`), the written proof (`fresh/PROOF.md`), an independent audit that re-derived every lemma with a separate
+rewriting engine and ran 45 consecutive cycles (`audit/AUDIT.md`), and the design of the formalisation with the generator
+for `S4/Data/` (`lean-design/`). While proving the checkers sound, one of them turned out to accept a wrong certificate
+(a missing premise was read as a default claim). It was fixed, every certificate was checked again against the fixed
+checker, and the counterexample is kept in `InstEq.lean` as a test that the fixed checker rejects it.
+
+**Is it new?** To our knowledge, yes. Checked on 2026-12-21 (UTC) in the same places as for `S₃`, with the same result
+and the same caveat: this is a limited search, not a proof that nobody has done it.
+
+**Not shown.** That 26 leaves is the smallest witness. The search finds a normal form for every term with at most 13
+leaves and leaves one 14-leaf term, `X X X (X X X) X X X X X X X X`, undecided within its limits. With the conservation
+theorem (as for `S₃`, not formalised here) the smallest witness has between 14 and 26 leaves; whether that 14-leaf term
+is one is not known.
 
 ## Iterated harmonic numbers (arXiv:2303.02832), `j = 2`
 

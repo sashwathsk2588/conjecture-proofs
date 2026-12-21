@@ -1,0 +1,11 @@
+PASS G1  t5 x y z -> x (b y z) (t4 y z)
+PASS G2  N u y z -> u (P y z) (X y z)
+PASS G3  P u y z -> u (X y z) (X y z)
+PASS L0  U a b c ->+ C[Theta(S0,R0)]  (20 steps)
+PASS L1  Theta(S0,R0) ->+ C[Theta(S1,R1)], S1 = t5 t9 D1  (33 steps; leaves S1=9699 R1=6579; r occurs in S1: True)
+PASS L2  Theta(S1,R1) ->+ C[Theta(S2,R2)], S2 = t5 t9 D2  (40 steps; leaves S2=4731 R2=2861; r occurs in S2: True)
+PASS L3  Theta(S2,R2) ->+ C[Theta(S3,R3)], S3 = t5 t9 D3  (68 steps; leaves S3=270773 R3=270547; r occurs in S3: True)
+PASS L1 with r := R0 (concrete chain from U a b c)
+PASS L2 with r := R0 (concrete chain from U a b c)
+PASS L3 with r := R0 (concrete chain from U a b c)
+ALL PASS

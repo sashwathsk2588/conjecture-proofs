@@ -1,0 +1,42 @@
+weak 3780
+W X X X (X (X X X)) x y r s t
+W X X X (X X X X X) x y r s t
+W X X X (X (X X (X X))) x y r s t
+W X X X (X (X (X X) X)) x y r s t
+W X (X X) X (X (X X X)) x y r s t
+W X X X (X X X X (X X)) x y r s t
+W X X X (X X (X X) X X) x y r s t
+W X X X (X (X X (X X X))) x y r s t
+W X X X (X (X X (X (X X)))) x y r s t
+W X X X (X (X (X X) (X X))) x y r s t
+W X X X (X (X (X X X) X)) x y r s t
+W X X X (X (X (X (X X)) X)) x y r s t
+W X (X X) X (X X X X X) x y r s t
+W X (X X) X (X (X X (X X))) x y r s t
+W X (X X) X (X (X (X X) X)) x y r s t
+W X (X X X) X (X X X) X x y r s t
+W X (X X X) X (X (X X X)) x y r s t
+W X (X (X X)) X (X (X X X)) x y r s t
+W X X X X X X (X X X) X x y r s t
+W X X X (X (X X X)) X X X x y r s t
+W X X X (X X X X (X X X)) x y r s t
+W X X X (X X X X (X (X X))) x y r s t
+W X X X (X X X (X X (X X))) x y r s t
+W X X X (X X X (X (X X X))) x y r s t
+W X X X (X X (X X) X (X X)) x y r s t
+W X X X (X X (X X X) X X) x y r s t
+W X X X (X X (X (X X)) X X) x y r s t
+W X X X (X X (X (X X)) (X X)) x y r s t
+W X X X (X (X (X X X) X) X) x y r s
+W X X X (X (X (X X X) X) X) x y r s t
+W X X X (X (X X (X X X X))) x y r s t
+W X X X (X (X X (X X (X X)))) x y r s t
+W X X X (X (X X (X (X X) X))) x y r s t
+W X X X (X (X X (X (X X X)))) x y r s t
+W X X X (X (X X (X (X (X X))))) x y r s t
+W X X X (X (X (X X) (X X X))) x y r s t
+W X X X (X (X (X X) (X (X X)))) x y r s t
+W X X X (X (X (X X X) (X X))) x y r s t
+W X X X (X (X (X (X X)) (X X))) x y r s t
+W X X X (X (X (X X X X) X)) x y r s t
+N 12 tried 765393 hits 0 0.9696512222290039

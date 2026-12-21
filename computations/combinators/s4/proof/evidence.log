@@ -1,0 +1,35 @@
+U is normal, tree leaves 23 DAG nodes 5
+
+(1) U applied to 3 arguments, each X or a fresh variable; budget 1e5 apply-misses
+   ('X', 'X', 'X') over budget, max depth 42739
+   ('X', 'X', 'v') over budget, max depth 42739
+   ('X', 'v', 'X') over budget, max depth 42739
+   ('X', 'v', 'v') over budget, max depth 42739
+   ('v', 'X', 'X') over budget, max depth 42739
+   ('v', 'X', 'v') over budget, max depth 42739
+   ('v', 'v', 'X') over budget, max depth 42739
+   ('v', 'v', 'v') over budget, max depth 42739
+   U applied to 1 variable(s): normal form found
+   U applied to 2 variable(s): normal form found
+
+(2) branch path of the in-progress call chain of U a b c (budget 1.5e5)
+   depth 64213 complete segments 71
+   segment lengths [93, 115, 137, 159, 181, 203, 225, 247] ... [1589, 1611, 1633]
+   all consecutive differences: [22]
+   segment k == A + (22-digit unit)^k + B for every complete segment: True
+
+(3) the smallest undecided term T, each leaf in turn replaced by a variable (budget 3e5)
+    aXX(XXX)XXXXXXXX normalises
+    XaX(XXX)XXXXXXXX normalises
+    XXa(XXX)XXXXXXXX normalises
+    XXX(aXX)XXXXXXXX normalises
+    XXX(XaX)XXXXXXXX normalises
+    XXX(XXa)XXXXXXXX normalises
+    XXX(XXX)aXXXXXXX normalises
+    XXX(XXX)XaXXXXXX normalises
+    XXX(XXX)XXaXXXXX normalises
+    XXX(XXX)XXXaXXXX normalises
+    XXX(XXX)XXXXaXXX normalises
+    XXX(XXX)XXXXXaXX normalises
+    XXX(XXX)XXXXXXaX OVER BUDGET
+    XXX(XXX)XXXXXXXa OVER BUDGET

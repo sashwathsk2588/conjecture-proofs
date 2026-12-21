@@ -1,5 +1,6 @@
 import ConjectureProofs.Combinators.Defs
 import ConjectureProofs.Combinators.S3
+import ConjectureProofs.Combinators.S4.Main
 import ConjectureProofs.Combinators.Check
 import ConjectureProofs.IteratedHarmonic.Basic
 import ConjectureProofs.IteratedHarmonic.ThreeAdic
