@@ -1,0 +1,17 @@
+size  2: pairs          1, distinct nfs         1, non-normalising pairs 0,    0.0s
+size  3: pairs          2, distinct nfs         2, non-normalising pairs 0,    0.0s
+size  4: pairs          5, distinct nfs         5, non-normalising pairs 0,    0.0s
+size  5: pairs         14, distinct nfs        14, non-normalising pairs 0,    0.0s
+size  6: pairs         42, distinct nfs        41, non-normalising pairs 0,    0.0s
+size  7: pairs        130, distinct nfs       126, non-normalising pairs 0,    0.0s
+size  8: pairs        415, distinct nfs       401, non-normalising pairs 0,    0.0s
+size  9: pairs       1358, distinct nfs      1310, non-normalising pairs 0,    0.0s
+size 10: pairs       4532, distinct nfs      4366, non-normalising pairs 0,    0.0s
+size 11: pairs      15364, distinct nfs     14790, non-normalising pairs 0,    0.0s
+size 12: pairs      52771, distinct nfs     50775, non-normalising pairs 0,    0.0s
+size 13: pairs     183254, distinct nfs    176268, non-normalising pairs 0,    0.1s
+size 14: pairs     642344, distinct nfs    617722, non-normalising pairs 0,    0.4s
+size 15: pairs    2269700, distinct nfs   2182365, non-normalising pairs 0,    1.4s
+size 16: pairs    8076049, distinct nfs   7764417, non-normalising pairs 0,    5.3s
+size 17: pairs   28912464, distinct nfs  27794474, non-normalising pairs 0,   20.8s
+python3 search_min.py 17 100000  19.90s user 5.38s system 95% cpu 26.478 total

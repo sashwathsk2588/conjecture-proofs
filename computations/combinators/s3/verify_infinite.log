@@ -1,0 +1,12 @@
+L1  Q y z -> XX(Xz)(yz)
+L2  b x ->^3 XX(X(XXXXx))(XX(X(XXXXx))(x(XXXXx)))  matches: True
+    reducts after 3 steps: 0 (0 means symbolic normal form)
+L4  b b ->^d C[b (Q b)] with least d = 3 ; size(b b) = 26
+L3  n=1: size(t_n)=30, least d with t_n ->^d C[t_(n+1)]: 4 (claimed n+3=4)
+L3  n=2: size(t_n)=34, least d with t_n ->^d C[t_(n+1)]: 5 (claimed n+3=5)
+L3  n=3: size(t_n)=38, least d with t_n ->^d C[t_(n+1)]: 6 (claimed n+3=6)
+L3  n=4: size(t_n)=42, least d with t_n ->^d C[t_(n+1)]: 7 (claimed n+3=7)
+L3  n=5: size(t_n)=46, least d with t_n ->^d C[t_(n+1)]: 8 (claimed n+3=8)
+L3  n=6: size(t_n)=50, least d with t_n ->^d C[t_(n+1)]: 9 (claimed n+3=9)
+b = X(XXX)X(XXXX)(XXXX)   t_1 = b (Q b) = X(XXX)X(XXXX)(XXXX)(XXXX(X(XXX)X(XXXX)(XXXX)))
+ALL CHECKS PASSED

@@ -1,3 +1,6 @@
+import ConjectureProofs.Combinators.Defs
+import ConjectureProofs.Combinators.S3
+import ConjectureProofs.Combinators.Check
 import ConjectureProofs.IteratedHarmonic.Basic
 import ConjectureProofs.IteratedHarmonic.ThreeAdic
 import ConjectureProofs.IteratedHarmonic.Wolstenholme
@@ -10,3 +13,5 @@ import ConjectureProofs.IteratedHarmonic.Cover5and13
 import ConjectureProofs.IteratedHarmonic.Headline
 import ConjectureProofs.IteratedHarmonic.HeadlineBig
 import ConjectureProofs.IteratedHarmonic.Check
+
+/-! Root module. Results are added under `ConjectureProofs/`. -/
