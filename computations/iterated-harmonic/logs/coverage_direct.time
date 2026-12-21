@@ -1,0 +1,1 @@
+python3 -I coverage_direct.py 3000000 > logs/coverage_direct.log  34.28s user 0.11s system 88% cpu 38.826 total
