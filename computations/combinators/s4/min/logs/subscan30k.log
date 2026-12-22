@@ -1,0 +1,17 @@
+frame 0 distinct nodes tested 49 frame-shaped 1 0s
+frame 2000 distinct nodes tested 18011 frame-shaped 201 5s
+frame 4000 distinct nodes tested 36117 frame-shaped 401 13s
+frame 6000 distinct nodes tested 54326 frame-shaped 601 24s
+frame 8000 distinct nodes tested 72237 frame-shaped 801 38s
+frame 10000 distinct nodes tested 90409 frame-shaped 1001 50s
+frame 12000 distinct nodes tested 108906 frame-shaped 1201 64s
+frame 14000 distinct nodes tested 127098 frame-shaped 1401 72s
+frame 16000 distinct nodes tested 145187 frame-shaped 1601 83s
+frame 18000 distinct nodes tested 163656 frame-shaped 1801 95s
+frame 20000 distinct nodes tested 181879 frame-shaped 2001 112s
+frame 22000 distinct nodes tested 200072 frame-shaped 2201 125s
+frame 24000 distinct nodes tested 218217 frame-shaped 2401 138s
+frame 26000 distinct nodes tested 236527 frame-shaped 2601 150s
+frame 28000 distinct nodes tested 254593 frame-shaped 2801 165s
+frame 30000 distinct nodes tested 272609 frame-shaped 3001 178s
+no hit in 30001 frames; distinct nodes 272609 frame-shaped 3001

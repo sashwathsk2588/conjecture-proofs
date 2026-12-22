@@ -1,5 +1,6 @@
 import ConjectureProofs.Combinators.S3
 import ConjectureProofs.Combinators.S4.Main
+import ConjectureProofs.Combinators.MinWitness
 
 /-!
 # Sole combinatory calculi: acceptance check
@@ -83,3 +84,52 @@ example : ¬ Terminating Step4 := S4_not_terminating
 /-- info: 'SoleCombinator.S4.ICert.sound' depends on axioms: [propext, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms S4.ICert.sound
+
+/-! ## Smallest terms with an infinite reduction -/
+
+/-- The leaf count used in the bounds: the number of occurrences of `X`. -/
+example : SoleCombinator.leaves X = 1 ∧ ∀ a b : Term, SoleCombinator.leaves (a ⬝ b) = SoleCombinator.leaves a + SoleCombinator.leaves b :=
+  ⟨rfl, fun _ _ => rfl⟩
+
+/-- For both rules, a term that reaches a normal form has no infinite reduction. -/
+example (t : Term) (h : ∃ n, Relation.ReflTransGen Step4 t n ∧ ∀ u, ¬ Step4 n u) :
+    Acc (fun t' t => Step4 t t') t := S4_sn_of_wn t h
+
+example (t : Term) (h : ∃ n, Relation.ReflTransGen Step3 t n ∧ ∀ u, ¬ Step3 n u) :
+    Acc (fun t' t => Step3 t t') t := S3_sn_of_wn t h
+
+/-- `S₄`: no term with at most 13 leaves has an infinite reduction; the 16-leaf term
+`X X X (X (X X) X (X X) X) X X X X X X` has one. -/
+example :
+    (∀ t : Term, SoleCombinator.leaves t ≤ 13 → Acc (fun t' t => Step4 t t') t) ∧
+    SoleCombinator.leaves (X ⬝ X ⬝ X ⬝ (X ⬝ (X ⬝ X) ⬝ X ⬝ (X ⬝ X) ⬝ X) ⬝ X ⬝ X ⬝ X ⬝ X ⬝ X ⬝ X) = 16 ∧
+    ¬ Acc (fun t' t => Step4 t t')
+      (X ⬝ X ⬝ X ⬝ (X ⬝ (X ⬝ X) ⬝ X ⬝ (X ⬝ X) ⬝ X) ⬝ X ⬝ X ⬝ X ⬝ X ⬝ X ⬝ X) :=
+  S4_min_witness_bounds
+
+/-- `S₃`: no term with at most 13 leaves has an infinite reduction; the 22-leaf term
+`X(X(X(X(XXX))))XXX(XXX)X(XXXX)(XXXX)` has one. -/
+example :
+    (∀ t : Term, SoleCombinator.leaves t ≤ 13 → Acc (fun t' t => Step3 t t') t) ∧
+    SoleCombinator.leaves (X ⬝ (X ⬝ (X ⬝ (X ⬝ (X ⬝ X ⬝ X)))) ⬝ X ⬝ X ⬝ X ⬝ (X ⬝ X ⬝ X) ⬝ X ⬝
+      (X ⬝ X ⬝ X ⬝ X) ⬝ (X ⬝ X ⬝ X ⬝ X)) = 22 ∧
+    ¬ Acc (fun t' t => Step3 t t')
+      (X ⬝ (X ⬝ (X ⬝ (X ⬝ (X ⬝ X ⬝ X)))) ⬝ X ⬝ X ⬝ X ⬝ (X ⬝ X ⬝ X) ⬝ X ⬝
+        (X ⬝ X ⬝ X ⬝ X) ⬝ (X ⬝ X ⬝ X ⬝ X)) :=
+  S3_min_witness_bounds
+
+/-- info: 'SoleCombinator.S4_min_witness_bounds' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4_min_witness_bounds
+
+/-- info: 'SoleCombinator.S3_min_witness_bounds' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S3_min_witness_bounds
+
+/-- info: 'SoleCombinator.S4_sn_of_wn' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S4_sn_of_wn
+
+/-- info: 'SoleCombinator.S3_sn_of_wn' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms S3_sn_of_wn

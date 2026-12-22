@@ -1,0 +1,2 @@
+n=22 kind=BUDGET weight=2 i=21 u=X (X (X (X X X)) X (X (X X X) X)) (X (X (X X X) X) X) (X X X) (X X X) | b=X
+n=22 kind=BUDGET weight=2 i=21 u=X (X (X (X (X X X)) X) (X X X) (X X)) (X (X (X (X X X)) X) (X X X) (X X) X) (X X) X | b=X

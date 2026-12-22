@@ -1,4 +1,5 @@
 .lake/
 __pycache__/
 .ruff_cache/
+.claude/
 computations/combinators/s4/s4

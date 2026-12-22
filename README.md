@@ -44,9 +44,8 @@ name; its `S₃` is not the rule above. This is a limited search, not a proof th
 `S₄`, the other open case, is settled in the next section.
 
 `computations/combinators/s3/` has the written proof (`PROOF.md`) and the scripts that check each step by plain rewriting
-and that search all terms with at most 17 leaves. Each of those reaches a normal form; since the rule is orthogonal and
-non-erasing, the classical conservation theorem (weak normalisation implies strong) then says none has an infinite reduction,
-so the smallest witness has between 18 and 26 leaves. That bound is computed and rests on a theorem not formalised here.
+and that search all terms with at most 17 leaves. `b b` is not the smallest witness: see "The smallest terms with an
+infinite reduction" below.
 
 ## Smullyan's combinator `S₄` is not terminating
 
@@ -91,10 +90,63 @@ checker, and the counterexample is kept in `InstEq.lean` as a test that the fixe
 **Is it new?** To our knowledge, yes. Checked on 2026-12-21 (UTC) in the same places as for `S₃`, with the same result
 and the same caveat: this is a limited search, not a proof that nobody has done it.
 
-**Not shown.** That 26 leaves is the smallest witness. The search finds a normal form for every term with at most 13
-leaves and leaves one 14-leaf term, `X X X (X X X) X X X X X X X X`, undecided within its limits. With the conservation
-theorem (as for `S₃`, not formalised here) the smallest witness has between 14 and 26 leaves; whether that 14-leaf term
-is one is not known.
+`U X X X` is not the smallest witness: see the next section.
+
+## The smallest terms with an infinite reduction
+
+How many leaves does the smallest term with an infinite reduction have?
+
+| Rule | Checked by Lean | With a search outside Lean |
+|---|---|---|
+| `S₃` | at least 14, at most 22 | exactly 22 |
+| `S₄` | 14, 15 or 16 | 14, 15 or 16 (eight candidates below 16 are undecided) |
+
+**What Lean proves** (`ConjectureProofs/Combinators/`):
+
+| File | Content |
+|---|---|
+| `Min/Klop.lean`, `Min/Rule.lean`, `Min/Measure.lean`, `Min/SN.lean` | `S3_sn_of_wn`, `S4_sn_of_wn`: for each rule, a term that reaches a normal form has no infinite reduction. The proof is Klop's lemma: the rule is locally confluent, and a measure strictly increases with every step (for `S₄` the leaf count; for `S₃`, where the leaf count can stay the same, `leaves³` minus the sum of the leaves' left depths). |
+| `Min/Cert.lean`, `Min/Sound.lean`, `Min/ClaimsSound.lean`, `Min/TablesSound.lean`, `Min/Assemble.lean`, `Min/Data/` | Every term with at most 13 leaves reaches a normal form, for each rule: a certificate (tables, by size, of the normal forms that can still head a redex within the bound, and a reduction claim for each pair that needs one) accepted by the kernel, and a checker proved sound for all terms up to the bound, including those whose normal forms are not stored. |
+| `Min/Main.lean` | `S3_sn_of_leaves_le`, `S4_sn_of_leaves_le`: no term with at most 13 leaves has an infinite reduction. |
+| `S4/Witness16.lean` | `X X X (X (X X) X (X X) X) X X X X X X` (16 leaves) reduces in four steps to `U X X X`, so it has an infinite reduction. |
+| `S3Witness22.lean` | `X(X(X(X(XXX))))XXX(XXX)X(XXXX)(XXXX)` (22 leaves) reduces in 17 steps to a term containing `b (Q (Q (Q b)))`, so it has an infinite reduction. |
+| `MinWitness.lean` | `S3_min_witness_bounds`, `S4_min_witness_bounds`: the two ends together. |
+
+**What rests on a search outside Lean.**
+
+* `S₃`: an exhaustive evaluation (`computations/combinators/s3/min/`) finds a normal form for every one of the roughly
+  9 billion terms with at most 21 leaves; with `S3_sn_of_wn` none of them has an infinite reduction, which makes 22 exact.
+  At 22 leaves it leaves exactly 11 terms without a normal form, and each of the 11 has a checked certificate of
+  divergence there (seven of them by patterns other than `b`). Lean checks the same statement only up to 13 leaves,
+  because the certificate grows by a factor of about 3.5 per leaf (about half an hour of build time at 14 by projection).
+  The search is a C++ program; its counts add up to the number of terms at every size (a consistency check against
+  skipped terms). A second
+  program, written from the rule alone without reading the first (`computations/combinators/s3/min-verify/`), gives the
+  same counts at every size from 1 to 22, including the 11 at 22. Two agreeing programs are strong evidence, not a
+  proof: an error shared by both is not excluded by Lean.
+* `S₄`: the earlier search (`computations/combinators/s4/`) finds a normal form for every term with at most 13 leaves,
+  which Lean now confirms. Below 16 leaves it leaves eight terms undecided: `X X X (X X X) X X X X X X X X` (14 leaves),
+  that term with one more `X` applied on either side, and five other 15-leaf terms. The 14-leaf term was followed for
+  at least 30,045 steps (`computations/combinators/s4/min/`); along the two reduction paths examined it does not reach
+  the family of `U X X X`, and it appears to follow a different, nested pattern. So the smallest `S₄` witness has exactly
+  16 leaves unless one of those eight terms diverges, and that is open. (That every other term with 14 or 15 leaves
+  reaches a normal form is the result of the C++ search, not of Lean, which stops at 13.)
+
+The 16-leaf term was found by searching backwards from `U a b c` (`computations/combinators/s4/min-upper/`); the
+22-leaf term by the exhaustive evaluation.
+
+**Is it new?** These bounds follow on from the two non-termination results above, which to our knowledge first
+appeared in this repository on 2026-12-21. A web search on 2026-12-22 (UTC) for the smallest non-terminating terms of
+these calculi found nothing besides this repository. As before, that is a limited search.
+
+## Median network on 13 inputs: not settled
+
+A comparator network on 13 channels is a median network if one fixed output always carries the 7th smallest input.
+M. V. S. Oliveira (arXiv:2612.27521, December 2026) reports that at least 31 comparators are needed; the best known
+network has 32. `computations/networks/median13/` records a search for a 31-comparator network (local search, and SAT
+on parts of a network). It found none; the best 31-comparator network it reached is wrong on 6 of the 8,192 0/1 inputs.
+This is evidence about the methods tried, not a proof that no such network exists, and nothing in that directory is
+checked by Lean.
 
 ## Iterated harmonic numbers (arXiv:2303.02832), `j = 2`
 
@@ -153,6 +205,15 @@ Lean `v4.36.0`, Mathlib `v4.36.0`.
 lake exe cache get
 lake build
 ```
+
+A clean build takes about half an hour beyond Mathlib's cache, most of it the kernel checking the certificates under
+`Combinators/Min/Data/` (about 20 minutes; the pieces are chained by imports so that they are built one at a time, each
+with a memory footprint of at most about 2.5 GB) and `Combinators/S4/Data/`. The build output for those certificates is
+about 950 MB.
+
+The files under `Combinators/Min/Data/` are generated, except `S4/Glue.lean`, which is written by hand. To regenerate
+them (byte-identical): `python3 computations/combinators/min-design/gen_split.py gen 13` for `S₄` and the same with
+`--rule=3` for `S₃`. The files under `Combinators/S4/Data/` come from `computations/combinators/s4/lean-design/gen_all.py`.
 
 ## Acknowledgement
 

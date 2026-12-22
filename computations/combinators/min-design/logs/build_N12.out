@@ -1,0 +1,9 @@
+{"module": "S4.Glue", "rc": 0, "killed": false, "wall": 5.9, "user": 4.4, "sys": 4.37, "maxrss_gb": 0.81, "peak_footprint_gb": 0.26, "polled_peak_footprint_gb": 0.0}
+{"module": "S4.Part0", "rc": 0, "killed": false, "wall": 26.1, "user": 23.47, "sys": 7.75, "maxrss_gb": 5.88, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.19}
+{"module": "S4.Part1", "rc": 0, "killed": false, "wall": 25.4, "user": 25.98, "sys": 6.71, "maxrss_gb": 5.95, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.23}
+{"module": "S4.Part2", "rc": 0, "killed": false, "wall": 28.8, "user": 10.05, "sys": 8.2, "maxrss_gb": 5.18, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 0.78}
+{"module": "S4.Def", "rc": 0, "killed": false, "wall": 25.5, "user": 6.29, "sys": 7.37, "maxrss_gb": 5.39, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 0.63}
+{"module": "S4.Check0", "rc": 0, "killed": false, "wall": 28.1, "user": 23.61, "sys": 7.14, "maxrss_gb": 6.37, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.66}
+{"module": "S4.Check1", "rc": 0, "killed": false, "wall": 46.4, "user": 40.93, "sys": 7.38, "maxrss_gb": 6.41, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.7}
+{"module": "S4.Check2", "rc": 0, "killed": false, "wall": 51.9, "user": 39.6, "sys": 7.7, "maxrss_gb": 6.71, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 2.19}
+{"module": "S4", "rc": 0, "killed": false, "wall": 12.1, "user": 7.42, "sys": 6.2, "maxrss_gb": 5.44, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 0.67}

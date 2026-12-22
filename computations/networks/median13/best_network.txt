@@ -1,0 +1,6 @@
+# NOT a median network. Best 31-comparator candidate found: it is wrong on 6 of the
+# 8192 0/1 inputs (all 6 among the 3432 inputs with six or seven 1s).
+# Check: python3 check_network.py best_network.txt   (expected: FAIL, 6 failing inputs)
+n=13 out=6
+(0,1) (4,7) (0,4) (10,11) (3,9) (5,8) (3,6) (8,11) (5,10) (1,7) (9,12) (0,5) (7,11) (1,8) (4,10) (8,12)
+(3,5) (5,9) (6,8) (6,9) (1,5) (8,10) (4,6) (7,9) (5,6) (2,7) (2,5) (6,7) (6,8) (5,6) (6,8)

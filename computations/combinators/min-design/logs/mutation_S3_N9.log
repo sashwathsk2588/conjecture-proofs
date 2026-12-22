@@ -1,0 +1,28 @@
+== mutate=tag
+✔ [18328/18335] Built ConjectureProofs.Combinators.Min.Data.S3.Part0 (3.5s)
+✔ [18330/18335] Built ConjectureProofs.Combinators.Min.Data.S3.Def (3.2s)
+✖ [18332/18335] Building ConjectureProofs.Combinators.Min.Data.S3.Check0 (3.8s)
+error: ConjectureProofs/Combinators/Min/Data/S3/Check0.lean:11:76: Tactic `decide` proved that the proposition
+is false
+error: ConjectureProofs/Combinators/Min/Data/S3/Check0.lean:69:82: Tactic `decide` proved that the proposition
+is false
+Some required targets logged failures:
+error: build failed
+== mutate=claim
+✔ [18328/18335] Built ConjectureProofs.Combinators.Min.Data.S3.Part0 (3.6s)
+✔ [18330/18335] Built ConjectureProofs.Combinators.Min.Data.S3.Def (3.2s)
+✖ [18332/18335] Building ConjectureProofs.Combinators.Min.Data.S3.Check0 (3.7s)
+error: ConjectureProofs/Combinators/Min/Data/S3/Check0.lean:13:76: Tactic `decide` proved that the proposition
+is false
+error: ConjectureProofs/Combinators/Min/Data/S3/Check0.lean:43:82: Tactic `decide` proved that the proposition
+is false
+Some required targets logged failures:
+error: build failed
+== mutate=pair
+✔ [18328/18335] Built ConjectureProofs.Combinators.Min.Data.S3.Part0 (4.1s)
+✔ [18330/18335] Built ConjectureProofs.Combinators.Min.Data.S3.Def (3.5s)
+✖ [18332/18335] Building ConjectureProofs.Combinators.Min.Data.S3.Check0 (4.0s)
+error: ConjectureProofs/Combinators/Min/Data/S3/Check0.lean:79:82: Tactic `decide` proved that the proposition
+is false
+Some required targets logged failures:
+error: build failed

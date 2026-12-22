@@ -1,0 +1,14 @@
+first frame at arg 11 dag 49
+frame 0 dag 55 t 0
+frame 50 dag 382 t 4
+frame 100 dag 419 t 9
+frame 150 dag 990 t 13
+frame 200 dag 1525 t 17
+frame 250 dag 2037 t 21
+frame 300 dag 2499 t 25
+frame 350 dag 2974 t 29
+frame 400 dag 3434 t 34
+frame 450 dag 3885 t 38
+frame 500 dag 4406 t 44
+frame 550 dag 823 t 48
+RESULT no U hit in 600 frames; digits 663566533656233356653365626531165623335665336562653333333566

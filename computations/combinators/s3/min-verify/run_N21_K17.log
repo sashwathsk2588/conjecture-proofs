@@ -1,0 +1,22 @@
+size  1 terms 1 normalising 1 undecided 0 distinct_nf 1 largest_nf 1 evaluated 0 nodes 1
+size  2 terms 1 normalising 1 undecided 0 distinct_nf 1 largest_nf 2 evaluated 0 nodes 2
+size  3 terms 2 normalising 2 undecided 0 distinct_nf 2 largest_nf 3 evaluated 0 nodes 4
+size  4 terms 5 normalising 5 undecided 0 distinct_nf 5 largest_nf 4 evaluated 0 nodes 9
+size  5 terms 14 normalising 14 undecided 0 distinct_nf 14 largest_nf 5 evaluated 0 nodes 23
+size  6 terms 42 normalising 42 undecided 0 distinct_nf 41 largest_nf 6 evaluated 1 nodes 64
+size  7 terms 132 normalising 132 undecided 0 distinct_nf 126 largest_nf 8 evaluated 5 nodes 190
+size  8 terms 429 normalising 429 undecided 0 distinct_nf 401 largest_nf 10 evaluated 22 nodes 590
+size  9 terms 1430 normalising 1430 undecided 0 distinct_nf 1310 largest_nf 12 evaluated 87 nodes 1894
+size 10 terms 4862 normalising 4862 undecided 0 distinct_nf 4366 largest_nf 15 evaluated 336 nodes 6230
+size 11 terms 16796 normalising 16796 undecided 0 distinct_nf 14790 largest_nf 19 evaluated 1271 nodes 20895
+size 12 terms 58786 normalising 58786 undecided 0 distinct_nf 50775 largest_nf 24 evaluated 4778 nodes 71159
+size 13 terms 208012 normalising 208012 undecided 0 distinct_nf 176268 largest_nf 30 evaluated 17884 nodes 245452
+size 14 terms 742900 normalising 742900 undecided 0 distinct_nf 617722 largest_nf 38 evaluated 66885 nodes 855473
+size 15 terms 2674440 normalising 2674440 undecided 0 distinct_nf 2182365 largest_nf 48 evaluated 250159 nodes 3008304
+size 16 terms 9694845 normalising 9694845 undecided 0 distinct_nf 7764417 largest_nf 83 evaluated 936612 nodes 10659405
+size 17 terms 35357670 normalising 35357670 undecided 0 distinct_nf 27794474 largest_nf 111 evaluated 3511610 nodes 38019088
+size 18 terms 129644790 normalising 129644790 undecided 0 largest_nf 193
+size 19 terms 477638700 normalising 477638700 undecided 0 largest_nf 260
+size 20 terms 1767263190 normalising 1767263190 undecided 0 largest_nf 515
+size 21 terms 6564120420 normalising 6564120420 undecided 0 largest_nf 1059
+done N=21 K=17

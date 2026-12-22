@@ -1,0 +1,30 @@
+{
+ "rule": "X x y z w v -> z (x w v) (y w v)",
+ "start": "X X X (X (X X) X (X X) X) X X X X X X",
+ "start_leaves": 16,
+ "steps": [
+  {
+   "pos": "ffff",
+   "result": "X (X X) X (X X) X (X X X) (X X X) X X X X"
+  },
+  {
+   "pos": "fffff",
+   "result": "X X (X X X (X X X)) (X X (X X X)) (X X X) X X X X"
+  },
+  {
+   "pos": "fff",
+   "result": "X X (X X X) (X (X X X) X) (X X X (X X X) (X X X) X) X X X"
+  },
+  {
+   "pos": "fffa",
+   "result": "X X (X X X) (X (X X X) X) (X X X (X (X X X) X) (X (X X X) X)) X X X"
+  }
+ ],
+ "U_pos": "",
+ "a": "X",
+ "b": "X",
+ "c": "X",
+ "P": "X X X",
+ "N": "X (X X X) X",
+ "V": "X X X (X (X X X) X) (X (X X X) X)"
+}

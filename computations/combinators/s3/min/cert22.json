@@ -1,0 +1,78 @@
+{
+ "claim": "the start term reduces to a term containing b (Q^3 b), which has an infinite reduction",
+ "start": "X(X(X(X(XXX))))XXX(XXX)X(XXXX)(XXXX)",
+ "steps": [
+  {
+   "pos": "LLL",
+   "result": "X(X(X(XXX)))X(X(XXX))(X(XXX))X(XXXX)(XXXX)"
+  },
+  {
+   "pos": "LL",
+   "result": "X(X(XXX))X(X(XXX)X)(X(XXX)X)(XXXX)(XXXX)"
+  },
+  {
+   "pos": "L",
+   "result": "X(XXX)X(X(XXX)X(XXXX))(X(XXX)X(XXXX))(XXXX)"
+  },
+  {
+   "pos": "",
+   "result": "XXXX(X(XXX)X(XXXX)(XXXX))(X(XXX)X(XXXX)(XXXX))"
+  },
+  {
+   "pos": "",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(X(XXX)X(XXXX)(XXXX)(X(XXX)X(XXXX)(XXXX)))"
+  },
+  {
+   "pos": "R",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))(XXXX(X(XXX)X(XXXX)(XXXX))))"
+  },
+  {
+   "pos": "R",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XXXX(X(XXX)X(XXXX)(XXXX))(XXXX(X(XXX)X(XXXX)(XXXX)))))"
+  },
+  {
+   "pos": "RR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(X(XXX)X(XXXX)(XXXX)(XXXX(X(XXX)X(XXXX)(XXXX))))))"
+  },
+  {
+   "pos": "RRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))))"
+  },
+  {
+   "pos": "RRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))))"
+  },
+  {
+   "pos": "RRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XXXX(X(XXX)X(XXXX)(XXXX))(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))))))"
+  },
+  {
+   "pos": "RRRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(X(XXX)X(XXXX)(XXXX)(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))))))"
+  },
+  {
+   "pos": "RRRRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XXXX(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))))))))"
+  },
+  {
+   "pos": "RRRRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))))))))"
+  },
+  {
+   "pos": "RRRRRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))))))))))"
+  },
+  {
+   "pos": "RRRRRRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XXXX(X(XXX)X(XXXX)(XXXX))(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))))))))))"
+  },
+  {
+   "pos": "RRRRRRRRR",
+   "result": "XX(X(X(XXX)X(XXXX)(XXXX)))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(X(XXX)X(XXXX)(XXXX))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(XX(X(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX))))))(X(XXX)X(XXXX)(XXXX)(XXXX(XXXX(XXXX(X(XXX)X(XXXX)(XXXX)))))))))))))))"
+  }
+ ],
+ "final": {
+  "pos": "RRRRRRRRRR",
+  "n": 3
+ }
+}

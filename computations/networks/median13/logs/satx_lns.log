@@ -1,0 +1,58 @@
+[     0s] lns start: 22 base networks, seed=1
+[     0s] lns start: 23 base networks, seed=3
+[    20s] it=1 w=7 last=UNSAT states=129 dt=20.3
+[    20s] summary w=7: {'SAT': 0, 'UNSAT': 1, 'UNKNOWN': 0}
+[    23s] it=2 w=6 last=UNSAT states=99 dt=2.7
+[    23s] summary w=6: {'SAT': 0, 'UNSAT': 1, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 1, 'UNKNOWN': 0}
+[    24s] it=3 w=6 last=UNSAT states=50 dt=0.5
+[    24s] summary w=6: {'SAT': 0, 'UNSAT': 2, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 1, 'UNKNOWN': 0}
+[    28s] it=4 w=7 last=UNSAT states=75 dt=4.6
+[    28s] summary w=6: {'SAT': 0, 'UNSAT': 2, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 2, 'UNKNOWN': 0}
+[    32s] it=5 w=7 last=UNSAT states=45 dt=3.9
+[    32s] summary w=6: {'SAT': 0, 'UNSAT': 2, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 3, 'UNKNOWN': 0}
+[   160s] it=20 w=5 last=UNSAT states=99 dt=1.7
+[   160s] summary w=5: {'SAT': 0, 'UNSAT': 3, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 11, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 6, 'UNKNOWN': 0}
+[   411s] it=40 w=7 last=UNSAT states=107 dt=3.5
+[   411s] summary w=5: {'SAT': 0, 'UNSAT': 3, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 18, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 13, 'UNKNOWN': 1}; w=8: {'SAT': 0, 'UNSAT': 4, 'UNKNOWN': 1}
+[   733s] it=60 w=6 last=UNSAT states=16 dt=0.4
+[   733s] summary w=5: {'SAT': 0, 'UNSAT': 3, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 24, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 24, 'UNKNOWN': 2}; w=8: {'SAT': 0, 'UNSAT': 4, 'UNKNOWN': 3}
+[   966s] it=80 w=6 last=UNSAT states=33 dt=0.5
+[   966s] summary w=5: {'SAT': 0, 'UNSAT': 3, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 37, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 30, 'UNKNOWN': 3}; w=8: {'SAT': 0, 'UNSAT': 4, 'UNKNOWN': 3}
+[  1095s] it=100 w=7 last=UNSAT states=105 dt=16.1
+[  1095s] summary w=5: {'SAT': 0, 'UNSAT': 3, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 44, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 43, 'UNKNOWN': 3}; w=8: {'SAT': 0, 'UNSAT': 4, 'UNKNOWN': 3}
+[  1266s] it=120 w=6 last=UNSAT states=29 dt=0.4
+[  1266s] summary w=5: {'SAT': 0, 'UNSAT': 7, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 53, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 49, 'UNKNOWN': 3}; w=8: {'SAT': 0, 'UNSAT': 5, 'UNKNOWN': 3}
+[  1434s] it=140 w=6 last=UNSAT states=100 dt=1.6
+[  1434s] summary w=5: {'SAT': 0, 'UNSAT': 7, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 67, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 55, 'UNKNOWN': 3}; w=8: {'SAT': 0, 'UNSAT': 5, 'UNKNOWN': 3}
+[  1678s] it=160 w=6 last=UNSAT states=64 dt=4.7
+[  1678s] summary w=5: {'SAT': 0, 'UNSAT': 7, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 77, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 63, 'UNKNOWN': 5}; w=8: {'SAT': 0, 'UNSAT': 5, 'UNKNOWN': 3}
+[  1898s] it=180 w=6 last=UNSAT states=112 dt=5.1
+[  1898s] summary w=5: {'SAT': 0, 'UNSAT': 7, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 88, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 68, 'UNKNOWN': 5}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 4}
+[  2080s] it=200 w=6 last=UNSAT states=299 dt=9.5
+[  2080s] summary w=5: {'SAT': 0, 'UNSAT': 7, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 100, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 75, 'UNKNOWN': 6}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 4}
+[  2238s] it=220 w=6 last=UNSAT states=298 dt=18.5
+[  2238s] summary w=5: {'SAT': 0, 'UNSAT': 7, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 107, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 88, 'UNKNOWN': 6}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 4}
+[  2430s] it=240 w=6 last=UNSAT states=61 dt=2.8
+[  2430s] summary w=5: {'SAT': 0, 'UNSAT': 12, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 116, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 93, 'UNKNOWN': 7}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 4}
+[  2616s] it=260 w=5 last=UNSAT states=48 dt=0.4
+[  2616s] summary w=5: {'SAT': 0, 'UNSAT': 20, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 121, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 100, 'UNKNOWN': 7}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 4}
+[  2765s] it=280 w=6 last=UNSAT states=23 dt=0.4
+[  2765s] summary w=5: {'SAT': 0, 'UNSAT': 22, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 131, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 107, 'UNKNOWN': 8}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 4}
+[  3045s] it=300 w=6 last=UNSAT states=35 dt=0.5
+[  3045s] summary w=5: {'SAT': 0, 'UNSAT': 22, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 138, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 117, 'UNKNOWN': 9}; w=8: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 6}
+[  3165s] it=320 w=7 last=UNSAT states=42 dt=4.2
+[  3165s] summary w=5: {'SAT': 0, 'UNSAT': 22, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 151, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 123, 'UNKNOWN': 9}; w=8: {'SAT': 0, 'UNSAT': 9, 'UNKNOWN': 6}
+[  3311s] it=340 w=6 last=UNSAT states=44 dt=1.2
+[  3311s] summary w=5: {'SAT': 0, 'UNSAT': 25, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 161, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 129, 'UNKNOWN': 10}; w=8: {'SAT': 0, 'UNSAT': 9, 'UNKNOWN': 6}
+[  3467s] it=360 w=6 last=UNSAT states=104 dt=9.5
+[  3467s] summary w=5: {'SAT': 0, 'UNSAT': 28, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 177, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 129, 'UNKNOWN': 11}; w=8: {'SAT': 0, 'UNSAT': 9, 'UNKNOWN': 6}
+[  3642s] it=380 w=7 last=UNSAT states=44 dt=2.3
+[  3642s] summary w=5: {'SAT': 0, 'UNSAT': 28, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 185, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 140, 'UNKNOWN': 12}; w=8: {'SAT': 0, 'UNSAT': 9, 'UNKNOWN': 6}
+[  3752s] it=400 w=6 last=UNSAT states=52 dt=1.6
+[  3752s] summary w=5: {'SAT': 0, 'UNSAT': 29, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 202, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 142, 'UNKNOWN': 12}; w=8: {'SAT': 0, 'UNSAT': 9, 'UNKNOWN': 6}
+[  3923s] it=420 w=6 last=UNSAT states=38 dt=0.5
+[  3923s] summary w=5: {'SAT': 0, 'UNSAT': 30, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 208, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 154, 'UNKNOWN': 12}; w=8: {'SAT': 0, 'UNSAT': 10, 'UNKNOWN': 6}
+[  4116s] it=440 w=7 last=UNSAT states=152 dt=34.7
+[  4116s] summary w=5: {'SAT': 0, 'UNSAT': 30, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 216, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 164, 'UNKNOWN': 12}; w=8: {'SAT': 0, 'UNSAT': 12, 'UNKNOWN': 6}
+[  4216s] summary w=5: {'SAT': 0, 'UNSAT': 30, 'UNKNOWN': 0}; w=6: {'SAT': 0, 'UNSAT': 223, 'UNKNOWN': 0}; w=7: {'SAT': 0, 'UNSAT': 165, 'UNKNOWN': 13}; w=8: {'SAT': 0, 'UNSAT': 12, 'UNKNOWN': 6}
+[  4216s] END

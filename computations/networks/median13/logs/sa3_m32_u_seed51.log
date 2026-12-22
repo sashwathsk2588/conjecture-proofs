@@ -1,0 +1,84 @@
+[0s] seed=51 restart=0 best_fail=1227
+[0s] seed=51 restart=0 best_fail=1197
+[0s] seed=51 restart=0 best_fail=1180
+[0s] seed=51 restart=0 best_fail=1169
+[0s] seed=51 restart=0 best_fail=1084
+[0s] seed=51 restart=0 best_fail=1072
+[0s] seed=51 restart=0 best_fail=1023
+[0s] seed=51 restart=0 best_fail=907
+[0s] seed=51 restart=0 best_fail=836
+[0s] seed=51 restart=0 best_fail=806
+[0s] seed=51 restart=0 best_fail=799
+[0s] seed=51 restart=0 best_fail=772
+[0s] seed=51 restart=0 best_fail=760
+[0s] seed=51 restart=0 best_fail=727
+[0s] seed=51 restart=0 best_fail=716
+[0s] seed=51 restart=0 best_fail=705
+[0s] seed=51 restart=0 best_fail=698
+[0s] seed=51 restart=0 best_fail=641
+[0s] seed=51 restart=0 best_fail=622
+[0s] seed=51 restart=0 best_fail=602
+[0s] seed=51 restart=0 best_fail=554
+[0s] seed=51 restart=0 best_fail=533
+[0s] seed=51 restart=0 best_fail=457
+[0s] seed=51 restart=0 best_fail=428
+[0s] seed=51 restart=0 best_fail=407
+[0s] seed=51 restart=0 best_fail=391
+[0s] seed=51 restart=0 best_fail=377
+[0s] seed=51 restart=0 best_fail=285
+[0s] seed=51 restart=0 best_fail=275
+[0s] seed=51 restart=0 best_fail=270
+[0s] seed=51 restart=0 best_fail=261
+[0s] seed=51 restart=0 best_fail=239
+[0s] seed=51 restart=0 best_fail=234
+[0s] seed=51 restart=0 best_fail=213
+[0s] seed=51 restart=0 best_fail=194
+[0s] seed=51 restart=0 best_fail=133
+[0s] seed=51 restart=0 best_fail=119
+[0s] seed=51 restart=0 best_fail=114
+[0s] seed=51 restart=0 best_fail=107
+[0s] seed=51 restart=0 best_fail=85
+[0s] seed=51 restart=0 best_fail=83
+[0s] seed=51 restart=0 best_fail=82
+[0s] seed=51 restart=0 best_fail=79
+[0s] seed=51 restart=0 best_fail=77
+[0s] seed=51 restart=0 best_fail=72
+[0s] seed=51 restart=0 best_fail=68
+[0s] seed=51 restart=0 best_fail=63
+[0s] seed=51 restart=0 best_fail=61
+[0s] seed=51 restart=0 best_fail=59
+[0s] seed=51 restart=0 best_fail=57
+[0s] seed=51 restart=0 best_fail=54
+[0s] seed=51 restart=0 best_fail=52
+[0s] seed=51 restart=0 best_fail=51
+[0s] seed=51 restart=0 best_fail=48
+[0s] seed=51 restart=0 best_fail=37
+[0s] seed=51 restart=0 best_fail=36
+[0s] seed=51 restart=0 best_fail=34
+[0s] seed=51 restart=0 best_fail=32
+[0s] seed=51 restart=0 best_fail=30
+[0s] seed=51 restart=0 best_fail=28
+[0s] seed=51 restart=0 best_fail=25
+[0s] seed=51 restart=0 best_fail=21
+[0s] seed=51 restart=0 best_fail=19
+[0s] seed=51 restart=0 best_fail=16
+[0s] seed=51 restart=0 best_fail=15
+[0s] seed=51 restart=0 best_fail=14
+[0s] seed=51 restart=0 best_fail=13
+[0s] seed=51 restart=0 best_fail=12
+[0s] seed=51 restart=0 best_fail=11
+[0s] seed=51 restart=0 best_fail=10
+NET n=13 m=32 out=6 fail=10: (3,5) (1,11) (2,8) (1,2) (9,12) (4,10) (6,12) (2,7) (7,10) (3,9) (5,11) (4,6) (6,8) (2,9) (10,12) (7,10) (1,2) (6,7) (7,11) (8,10) (5,9) (0,7) (3,4) (2,4) (8,9) (4,8) (0,4) (7,8) (4,7) (5,6) (4,6) (6,7)
+[0s] seed=51 restart=0 best_fail=9
+NET n=13 m=32 out=6 fail=9: (0,6) (3,4) (5,11) (4,6) (1,10) (0,2) (1,5) (0,9) (2,5) (3,8) (8,10) (1,3) (9,11) (4,5) (4,12) (0,3) (2,3) (8,9) (4,8) (5,9) (6,10) (3,8) (6,11) (5,6) (6,12) (2,3) (5,7) (3,5) (7,8) (6,7) (5,7) (5,6)
+[1s] seed=51 restart=0 best_fail=7
+NET n=13 m=32 out=6 fail=7: (0,11) (1,9) (6,11) (3,5) (8,10) (7,12) (1,3) (9,12) (2,6) (5,9) (3,7) (9,11) (9,10) (1,2) (0,8) (2,4) (0,3) (4,6) (5,7) (4,8) (7,8) (2,3) (10,12) (3,9) (6,10) (4,5) (5,6) (3,5) (5,7) (6,7) (6,9) (5,6)
+[1s] seed=51 restart=0 best_fail=6
+NET n=13 m=32 out=6 fail=6: (3,12) (2,11) (3,10) (6,7) (0,8) (7,10) (0,2) (0,3) (4,9) (3,4) (1,4) (11,12) (3,6) (2,5) (8,9) (4,5) (4,8) (8,10) (8,12) (5,9) (7,11) (4,7) (1,6) (5,11) (1,2) (7,8) (2,5) (2,7) (5,8) (6,7) (5,7) (5,6)
+[2s] seed=51 restart=0 best_fail=4
+NET n=13 m=32 out=6 fail=4: (0,8) (2,5) (7,12) (8,12) (4,6) (5,6) (0,7) (2,4) (1,3) (1,11) (1,2) (0,2) (9,11) (3,10) (2,8) (3,4) (4,7) (7,11) (6,12) (2,3) (6,10) (6,8) (3,4) (6,7) (4,9) (4,6) (3,6) (5,6) (6,8) (7,9) (6,7) (5,6)
+[367s] seed=51 restart=1 best_fail=2
+NET n=13 m=32 out=6 fail=2: (2,7) (9,12) (10,11) (5,8) (2,9) (3,4) (0,1) (3,5) (5,9) (0,5) (0,10) (4,7) (6,10) (8,11) (1,10) (3,6) (9,10) (4,9) (2,6) (1,12) (1,8) (9,12) (1,4) (7,8) (9,11) (6,7) (5,9) (5,6) (7,9) (4,7) (4,6) (6,7)
+[383s] seed=51 restart=1 best_fail=0
+NET n=13 m=32 out=6 fail=0: (9,11) (5,7) (1,6) (2,8) (3,12) (8,12) (6,7) (7,12) (6,8) (2,3) (1,5) (8,11) (1,2) (4,10) (4,9) (2,4) (8,10) (6,8) (3,8) (4,6) (5,9) (10,11) (3,5) (8,9) (6,8) (0,5) (5,8) (7,10) (5,7) (5,6) (0,6) (6,7)
+FOUND

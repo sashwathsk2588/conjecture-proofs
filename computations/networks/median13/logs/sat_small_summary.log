@@ -1,0 +1,11 @@
+[     0s] start n=5 m=7 sym=True out=None init=30 add=8 seed=1
+[     0s] iter 1 |inputs|=20 clauses=8678 SAT; network fails 0/20 inputs
+[     0s] FOUND n=5 m=7 out=2: (0,1) (3,4) (0,3) (1,4) (1,2) (2,3) (1,2)
+[     0s] start n=5 m=6 sym=True out=None init=30 add=8 seed=1
+[     0s] iter 1 |inputs|=20 vars=1305 clauses=7467 -> UNSAT (assumptions: sym S1,S2)
+[    12s] iter 17 |inputs|=69 clauses=73898 SAT; network fails 1/70 inputs
+[    14s] iter 18 |inputs|=70 clauses=74900 SAT; network fails 0/70 inputs
+[    14s] FOUND n=7 m=13 out=3: (1,4) (5,6) (1,5) (0,5) (2,3) (0,2) (3,5) (3,4) (4,6) (2,4) (3,4) (2,3) (1,3)
+[    30s] iter 14 |inputs|=68 clauses=67356 SAT; network fails 1/70 inputs
+[    33s] iter 15 |inputs|=69 clauses=68282 SAT; network fails 1/70 inputs
+[   299s] iter 16 UNKNOWN/timeout

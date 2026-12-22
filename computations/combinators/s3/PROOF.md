@@ -140,7 +140,8 @@ need its own Lean proof if anyone formalises "no normal form".
   Up to 17 leaves it found no pair whose `apply` loops or exceeds 10⁵ firing calls
   (28.9M pairs at size 17, 21 s in total; see `search_min.log`). So **the smallest
   non-terminating term has between 18 and 26 leaves.** I did not pin it down further: size 18
-  would need about 10⁸ stored normal forms.
+  would need about 10⁸ stored normal forms. (Superseded: the smallest witness has exactly 22 leaves,
+  see `min/README.md`.)
 * Among self-applications `u u` with `u` normal and at most 13 leaves, `b` is the *only* one that
   does not finish under a budget of 20000 firing calls (`search_selfapp.log`).
 * "Slow growth of normal forms suggests termination": this was misleading. The largest normal-form

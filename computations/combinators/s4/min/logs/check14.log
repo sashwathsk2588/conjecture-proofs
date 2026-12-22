@@ -1,0 +1,31 @@
+$ python3 check14.py            (2026-12-21; data14.json recorded earlier by `python3 check14.py --record`)
+PASS P1  T14 has 14 leaves; 13-leaf prefix -> normal form by 45 plain tree steps (2264 leaves), equal to the engine nf (18 graph steps)
+PASS P2  T14 ->* f0 = nf13 X, and f0 is a frame
+PASS P5  U a b c ->* nf(U a b) c (2 graph steps), then 1308 base digits -> a frame equal to Sigma theta6 (a, b, c variables)
+PASS P3  30000 digits replay from f0, every term a frame (124253 graph steps, so T14 ->+ C[f_30000] in >= 30000 genuine steps); 31 checkpoint fingerprints match
+PASS P4  hub frame H b (H = X X c2 c3 c4 closed, fixed) occurs at 307 recorded indices (first [15], last [29992]), each with a different b
+PASS P6  (informational) no frame on the path is an instance of U a, nf(U a) b, a base-path frame of U a b c, or Sigma  []
+ALL PASS  (283s)
+
+$ python3 check14.py --mutate-digit          (digit 5000 changed)
+PASS P1  ...
+PASS P2  ...
+mutated digit 5000
+PASS P5  ...
+not a frame after digit 5003
+FAIL P3  30000 digits replay from f0, every term a frame (20797 graph steps, ...); 6 checkpoint fingerprints match
+FAIL P4  hub frame H b ... occurs at 87 recorded indices (first [15], last [4997]), ...
+PASS P6  ...
+SOME FAIL  (42s)
+
+$ python3 check14.py --mutate-rule 2000      (x and y swapped in the plain-tree contractum)
+FAIL P1  T14 has 14 leaves; 13-leaf prefix -> normal form by 6 plain tree steps (57 leaves), equal to the engine nf (18 graph steps)
+PASS P2  ...
+PASS P5  ...
+FAIL P3  2000 digits replay from f0 ... ; 3 checkpoint fingerprints match
+FAIL P4  ... occurs at 53 recorded indices ...
+PASS P6  ...
+SOME FAIL  (9s)
+
+(P3/P4 also fail in the rule-mutation run only because a 2000-digit prefix is compared with the 30000-digit
+record; the decisive failure there is P1.)

@@ -1,0 +1,22 @@
+$ python3 scan_b_arg.py 14 20000
+normal forms of terms with <= 14 leaves: 854029
+b y over budget 20000: 13 of 854029
+   y = X(XXX)X(XXXX)(XXXX)
+   y = X(XX(XX))X(XXXX)(XXXX)
+   y = X(XXX)X(XXX(XX))(XXXX)
+   y = X(XXX)X(XXXX)(X(XX)XX)
+   y = X(X(XX)X)X(XXXX)(XXXX)
+   y = X(XXX)(XX)(XXXX)(XXXX)
+   y = X(XXX)X(XXXX)(XXX(XX))
+   y = X(XXX)X(XX(XX)X)(XXXX)
+   y = X(XXX)X(X(XX)XX)(XXXX)
+   y = X(XXX)X(XXXX)(XX(XX)X)
+   y = X(XXX)X(X(XX)XX)(X(XX)XX)
+   y = X(XXX)X(XX(XX)X)(XX(XX)X)
+   y = X(XXX)X(XXX(XX))(XXX(XX))
+$ python3 scan_b_arg.py 13 20000
+normal forms of terms with <= 13 leaves: 245162
+b y over budget 20000: 1 of 245162
+   y = X(XXX)X(XXXX)(XXXX)
+(Both runs use budget 20000 memo-miss apply calls; "over budget" is undecided, not a proof of divergence.
+ y = b itself diverges, PROOF.md; the 14-leaf ones were not analysed further and are 27-leaf terms b y.)

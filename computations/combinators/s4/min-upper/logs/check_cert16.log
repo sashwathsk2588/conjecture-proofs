@@ -1,0 +1,7 @@
+OK: 16 leaves, 4 steps, U a b c at position "" with a=X b=X c=X; final term 26 leaves
+mutation rejected: wrong position -> not a 5-argument X node at fffff
+mutation rejected: wrong result -> step 1 result mismatch
+mutation rejected: dropped step -> not a 5-argument X node at fffa
+mutation rejected: wrong a -> final subterm is not U a b c
+mutation rejected: start with extra leaf -> not a 5-argument X node at ffff
+mutation rejected: swapped steps -> not a 5-argument X node at fffff

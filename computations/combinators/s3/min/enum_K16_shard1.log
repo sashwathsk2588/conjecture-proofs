@@ -1,0 +1,26 @@
+size  1: terms 1
+size  2: terms 1 normalise 1 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 1 distinct_nf 1 largest_nf 2 | fail-pairs loop 0 bud 0 | nodes 2 memo_steps 0 0.0s
+size  3: terms 2 normalise 2 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 2 distinct_nf 2 largest_nf 3 | fail-pairs loop 0 bud 0 | nodes 4 memo_steps 0 0.0s
+size  4: terms 5 normalise 5 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 5 distinct_nf 5 largest_nf 4 | fail-pairs loop 0 bud 0 | nodes 9 memo_steps 0 0.0s
+size  5: terms 14 normalise 14 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 14 distinct_nf 14 largest_nf 5 | fail-pairs loop 0 bud 0 | nodes 23 memo_steps 0 0.0s
+size  6: terms 42 normalise 42 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 42 distinct_nf 41 largest_nf 6 | fail-pairs loop 0 bud 0 | nodes 64 memo_steps 1 0.0s
+size  7: terms 132 normalise 132 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 130 distinct_nf 126 largest_nf 8 | fail-pairs loop 0 bud 0 | nodes 190 memo_steps 6 0.0s
+size  8: terms 429 normalise 429 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 415 distinct_nf 401 largest_nf 10 | fail-pairs loop 0 bud 0 | nodes 590 memo_steps 26 0.0s
+size  9: terms 1430 normalise 1430 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 1358 distinct_nf 1310 largest_nf 12 | fail-pairs loop 0 bud 0 | nodes 1894 memo_steps 105 0.0s
+size 10: terms 4862 normalise 4862 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 4532 distinct_nf 4366 largest_nf 15 | fail-pairs loop 0 bud 0 | nodes 6230 memo_steps 409 0.1s
+size 11: terms 16796 normalise 16796 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 15364 distinct_nf 14790 largest_nf 19 | fail-pairs loop 0 bud 0 | nodes 20895 memo_steps 1559 0.1s
+size 12: terms 58786 normalise 58786 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 52771 distinct_nf 50775 largest_nf 24 | fail-pairs loop 0 bud 0 | nodes 71159 memo_steps 5863 0.1s
+size 13: terms 208012 normalise 208012 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 183254 distinct_nf 176268 largest_nf 30 | fail-pairs loop 0 bud 0 | nodes 245452 memo_steps 21886 0.1s
+size 14: terms 742900 normalise 742900 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 642344 distinct_nf 617722 largest_nf 38 | fail-pairs loop 0 bud 0 | nodes 855473 memo_steps 81407 0.1s
+size 15: terms 2674440 normalise 2674440 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 2269700 distinct_nf 2182365 largest_nf 48 | fail-pairs loop 0 bud 0 | nodes 3008304 memo_steps 302290 0.3s
+size 16: terms 9694845 normalise 9694845 loop 0 over_budget 0 other 0 unevaluated 0 | pairs 8076049 distinct_nf 7764417 largest_nf 83 | fail-pairs loop 0 bud 0 | nodes 10659405 memo_steps 1122038 1.1s
+RAW shard 1/2 n=17 norm=17680180 loop=0 bud=0 other=0 evalpairs=14456194 failpairs_loop=0 failpairs_bud=0
+size 17: terms 35357670 normalise 17680180 loop 0 over_budget 0 other 0 unevaluated 17677490 | evaluated_pairs 14456194 largest_nf 111 | fail-pairs loop 0 bud 0 | compactions 15 nodes_peak_after 10659405 memo_steps 2731554 2.4s
+RAW shard 1/2 n=18 norm=64829525 loop=0 bud=0 other=0 evalpairs=82064377 failpairs_loop=0 failpairs_bud=0
+size 18: terms 129644790 normalise 64829525 loop 0 over_budget 0 other 0 unevaluated 64815265 | evaluated_pairs 82064377 largest_nf 193 | fail-pairs loop 0 bud 0 | compactions 21 nodes_peak_after 10659408 memo_steps 12526620 12.7s
+RAW shard 1/2 n=19 norm=238845068 loop=0 bud=0 other=0 evalpairs=388621120 failpairs_loop=0 failpairs_bud=0
+size 19: terms 477638700 normalise 238845068 loop 0 over_budget 0 other 0 unevaluated 238793632 | evaluated_pairs 388621120 largest_nf 260 | fail-pairs loop 0 bud 0 | compactions 46 nodes_peak_after 10659411 memo_steps 60821380 69.0s
+RAW shard 1/2 n=20 norm=883704070 loop=0 bud=0 other=0 evalpairs=1691750284 failpairs_loop=0 failpairs_bud=0
+size 20: terms 1767263190 normalise 883704070 loop 0 over_budget 0 other 0 unevaluated 883559120 | evaluated_pairs 1691750284 largest_nf 515 | fail-pairs loop 0 bud 0 | compactions 161 nodes_peak_after 10659412 memo_steps 280754831 324.3s
+RAW shard 1/2 n=21 norm=3282311252 loop=0 bud=0 other=0 evalpairs=7022831210 failpairs_loop=0 failpairs_bud=0
+size 21: terms 6564120420 normalise 3282311252 loop 0 over_budget 0 other 0 unevaluated 3281809168 | evaluated_pairs 7022831210 largest_nf 1059 | fail-pairs loop 0 bud 0 | compactions 650 nodes_peak_after 10659415 memo_steps 1225297275 1521.9s

@@ -1,0 +1,23 @@
+size  1: terms 1 =
+size  2: terms 1 =; normalising 1 =; distinct_nf 1 =; largest_nf 2 =; pairs 1 =; without_nf 0 =
+size  3: terms 2 =; normalising 2 =; distinct_nf 2 =; largest_nf 3 =; pairs 2 =; without_nf 0 =
+size  4: terms 5 =; normalising 5 =; distinct_nf 5 =; largest_nf 4 =; pairs 5 =; without_nf 0 =
+size  5: terms 14 =; normalising 14 =; distinct_nf 14 =; largest_nf 5 =; pairs 14 =; without_nf 0 =
+size  6: terms 42 =; normalising 42 =; distinct_nf 41 =; largest_nf 6 =; pairs 42 =; without_nf 0 =
+size  7: terms 132 =; normalising 132 =; distinct_nf 126 =; largest_nf 8 =; pairs 130 =; without_nf 0 =
+size  8: terms 429 =; normalising 429 =; distinct_nf 401 =; largest_nf 10 =; pairs 415 =; without_nf 0 =
+size  9: terms 1430 =; normalising 1430 =; distinct_nf 1310 =; largest_nf 12 =; pairs 1358 =; without_nf 0 =
+size 10: terms 4862 =; normalising 4862 =; distinct_nf 4366 =; largest_nf 15 =; pairs 4532 =; without_nf 0 =
+size 11: terms 16796 =; normalising 16796 =; distinct_nf 14790 =; largest_nf 19 =; pairs 15364 =; without_nf 0 =
+size 12: terms 58786 =; normalising 58786 =; distinct_nf 50775 =; largest_nf 24 =; pairs 52771 =; without_nf 0 =
+size 13: terms 208012 =; normalising 208012 =; distinct_nf 176268 =; largest_nf 30 =; pairs 183254 =; without_nf 0 =
+size 14: terms 742900 =; normalising 742900 =; distinct_nf 617722 =; largest_nf 38 =; pairs 642344 =; without_nf 0 =
+size 15: terms 2674440 =; normalising 2674440 =; distinct_nf 2182365 =; largest_nf 48 =; pairs 2269700 =; without_nf 0 =
+size 16: terms 9694845 =; normalising 9694845 =; distinct_nf 7764417 =; largest_nf 83 =; pairs 8076049 =; without_nf 0 =
+size 17: terms 35357670 =; normalising 35357670 =; distinct_nf 27794474 =; largest_nf 111 =; pairs 28912464 =; without_nf 0 =
+size 18: not in their logs
+size 19: not in their logs
+size 20: not in their logs
+size 21: not in their logs
+size 22: terms 24466267020 =; normalising 24466267009 =; largest_nf 4218 =; without_nf 11 =
+differences: 0

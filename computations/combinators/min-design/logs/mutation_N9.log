@@ -1,0 +1,26 @@
+== mutate=tag
+✔ [18270/18277] Built ConjectureProofs.Combinators.Min.Data.S4.Part0 (3.4s)
+✔ [18272/18277] Built ConjectureProofs.Combinators.Min.Data.S4.Def (2.8s)
+✖ [18274/18277] Building ConjectureProofs.Combinators.Min.Data.S4.Check0 (4.4s)
+error: ConjectureProofs/Combinators/Min/Data/S4/Check0.lean:11:68: Tactic `decide` proved that the proposition
+is false
+Some required targets logged failures:
+error: build failed
+== mutate=claim
+✔ [18270/18277] Built ConjectureProofs.Combinators.Min.Data.S4.Part0 (6.3s)
+✔ [18272/18277] Built ConjectureProofs.Combinators.Min.Data.S4.Def (3.5s)
+✖ [18274/18277] Building ConjectureProofs.Combinators.Min.Data.S4.Check0 (4.3s)
+error: ConjectureProofs/Combinators/Min/Data/S4/Check0.lean:13:76: Tactic `decide` proved that the proposition
+is false
+error: ConjectureProofs/Combinators/Min/Data/S4/Check0.lean:43:82: Tactic `decide` proved that the proposition
+is false
+Some required targets logged failures:
+error: build failed
+== mutate=pair
+✔ [18270/18277] Built ConjectureProofs.Combinators.Min.Data.S4.Part0 (4.3s)
+✔ [18272/18277] Built ConjectureProofs.Combinators.Min.Data.S4.Def (3.2s)
+✖ [18274/18277] Building ConjectureProofs.Combinators.Min.Data.S4.Check0 (4.3s)
+error: ConjectureProofs/Combinators/Min/Data/S4/Check0.lean:79:82: Tactic `decide` proved that the proposition
+is false
+Some required targets logged failures:
+error: build failed

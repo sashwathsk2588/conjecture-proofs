@@ -1,0 +1,5 @@
+✔ [18328/18377] Built ConjectureProofs.Combinators.Min.Data.S3.Part0 (9.6s)
+✔ [18342/18377] Built ConjectureProofs.Combinators.Min.Data.S3.Def (3.3s)
+✔ [18344/18377] Built ConjectureProofs.Combinators.Min.Data.S3.Check0 (12s)
+Build completed successfully (18377 jobs).
+       29.91 real        32.00 user        10.03 sys

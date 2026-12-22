@@ -1,0 +1,7 @@
+S3: terms<= 13 leaves, 66691 steps tested (42484 leaf-preserving)
+   leaves             failures    42484   e.g. (((((('X', 'X'), 'X'), 'X'), 'X'), 'X'), ((('X', 'X'), ('X', 'X')), ('X', 'X')))
+   -ldSum             failures     9446   e.g. (((((('X', 'X'), 'X'), 'X'), 'X'), ('X', ('X', ('X', 'X')))), ((('X', 'X'), ('X', ('X', ('X', ('X', 'X'))))), ('X', ('X', ('X', ('X', 'X'))))))
+   leaves^3 - ldSum   failures        0
+S4: terms<= 13 leaves, 66691 steps tested (0 leaf-preserving)
+   leaves             failures        0
+python3 test_measure.py 13  2.10s user 0.01s system 99% cpu 2.117 total

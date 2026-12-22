@@ -1,0 +1,74 @@
+[     0s] prefix start seed=2
+[   122s] depth=17 width=8 raw_states=72 reduced=72 -> UNKNOWN dt=120.1
+[   242s] depth=17 width=8 raw_states=76 reduced=76 -> UNKNOWN dt=120.1
+[     0s] prefix start seed=4
+[   123s] depth=21 width=16 raw_states=43 reduced=43 -> UNKNOWN dt=120.1
+[     0s] prefix start seed=5
+[    32s] depth=22 width=32 raw_states=39 reduced=39 -> UNSAT dt=24.2
+[    85s] depth=22 width=32 raw_states=39 reduced=39 -> UNSAT dt=53.0
+[   122s] depth=22 width=32 raw_states=39 reduced=39 -> UNSAT dt=36.6
+[   166s] depth=22 width=32 raw_states=36 reduced=36 -> UNSAT dt=44.1
+[   166s] summary depth=22: {'SAT': 0, 'UNSAT': 4, 'UNKNOWN': 0}
+[   208s] depth=22 width=16 raw_states=37 reduced=37 -> UNSAT dt=39.0
+[   234s] depth=22 width=16 raw_states=38 reduced=38 -> UNSAT dt=26.1
+[   270s] depth=22 width=16 raw_states=37 reduced=37 -> UNSAT dt=36.3
+[   312s] depth=22 width=16 raw_states=38 reduced=38 -> UNSAT dt=42.4
+[   312s] summary depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}
+[   434s] depth=21 width=8 raw_states=36 reduced=36 -> UNKNOWN dt=120.1
+[   554s] depth=21 width=8 raw_states=39 reduced=39 -> UNKNOWN dt=120.1
+[   674s] depth=21 width=8 raw_states=39 reduced=39 -> UNKNOWN dt=120.1
+[   794s] depth=21 width=8 raw_states=39 reduced=39 -> UNKNOWN dt=120.1
+[   794s] summary depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}
+[   805s] depth=23 width=16 raw_states=34 reduced=34 -> UNSAT dt=7.6
+[   811s] depth=23 width=16 raw_states=34 reduced=34 -> UNSAT dt=6.3
+[   820s] depth=23 width=16 raw_states=34 reduced=34 -> UNSAT dt=8.5
+[   829s] depth=23 width=16 raw_states=34 reduced=34 -> UNSAT dt=8.8
+[   829s] summary depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 4, 'UNKNOWN': 0}
+[   841s] depth=23 width=8 raw_states=34 reduced=34 -> UNSAT dt=11.1
+[   851s] depth=23 width=8 raw_states=34 reduced=34 -> UNSAT dt=10.1
+[   859s] depth=23 width=8 raw_states=34 reduced=34 -> UNSAT dt=7.3
+[   868s] depth=23 width=8 raw_states=34 reduced=34 -> UNSAT dt=9.4
+[   868s] summary depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}
+[   878s] depth=23 width=16 raw_states=30 reduced=30 -> UNSAT dt=6.0
+[   886s] depth=23 width=16 raw_states=30 reduced=30 -> UNSAT dt=8.5
+[   895s] depth=23 width=16 raw_states=30 reduced=30 -> UNSAT dt=9.0
+[   903s] depth=23 width=16 raw_states=31 reduced=31 -> UNSAT dt=7.8
+[   903s] summary depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 12, 'UNKNOWN': 0}
+[  1026s] depth=20 width=16 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  1146s] depth=20 width=16 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  1266s] depth=20 width=16 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  1386s] depth=20 width=16 raw_states=52 reduced=52 -> UNKNOWN dt=120.1
+[  1386s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 12, 'UNKNOWN': 0}
+[  1513s] depth=21 width=32 raw_states=41 reduced=41 -> UNKNOWN dt=120.1
+[  1633s] depth=21 width=32 raw_states=43 reduced=43 -> UNKNOWN dt=120.1
+[  1753s] depth=21 width=32 raw_states=43 reduced=43 -> UNKNOWN dt=120.1
+[  1873s] depth=21 width=32 raw_states=41 reduced=41 -> UNKNOWN dt=120.1
+[  1873s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 8}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 12, 'UNKNOWN': 0}
+[  1884s] depth=23 width=32 raw_states=34 reduced=34 -> UNSAT dt=3.7
+[  1890s] depth=23 width=32 raw_states=34 reduced=34 -> UNSAT dt=6.1
+[  1899s] depth=23 width=32 raw_states=34 reduced=34 -> UNSAT dt=8.5
+[  1908s] depth=23 width=32 raw_states=34 reduced=34 -> UNSAT dt=9.1
+[  1908s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 8}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 16, 'UNKNOWN': 0}
+[  2031s] depth=21 width=16 raw_states=44 reduced=44 -> UNKNOWN dt=120.1
+[  2152s] depth=21 width=16 raw_states=43 reduced=43 -> UNKNOWN dt=120.1
+[  2272s] depth=21 width=16 raw_states=43 reduced=43 -> UNKNOWN dt=120.1
+[  2392s] depth=21 width=16 raw_states=43 reduced=43 -> UNKNOWN dt=120.1
+[  2392s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 4}; depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 12}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 16, 'UNKNOWN': 0}
+[  2513s] depth=20 width=8 raw_states=50 reduced=50 -> UNKNOWN dt=120.1
+[  2633s] depth=20 width=8 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  2754s] depth=20 width=8 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  2874s] depth=20 width=8 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  2874s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 8}; depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 12}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 16, 'UNKNOWN': 0}
+[  2997s] depth=20 width=16 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  3117s] depth=20 width=16 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  3237s] depth=20 width=16 raw_states=51 reduced=51 -> UNKNOWN dt=120.1
+[  3357s] depth=20 width=16 raw_states=50 reduced=50 -> UNKNOWN dt=120.1
+[  3357s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 12}; depth=21: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 12}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 16, 'UNKNOWN': 0}
+[  3484s] depth=21 width=32 raw_states=44 reduced=44 -> UNKNOWN dt=120.1
+[  3604s] depth=21 width=32 raw_states=44 reduced=44 -> UNKNOWN dt=120.1
+[  3722s] depth=21 width=32 raw_states=43 reduced=43 -> UNSAT dt=118.6
+[  3834s] depth=21 width=32 raw_states=43 reduced=43 -> UNSAT dt=111.9
+[  3834s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 12}; depth=21: {'SAT': 0, 'UNSAT': 2, 'UNKNOWN': 14}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 16, 'UNKNOWN': 0}
+[  3960s] depth=20 width=32 raw_states=45 reduced=45 -> UNKNOWN dt=120.1
+[  3960s] summary depth=20: {'SAT': 0, 'UNSAT': 0, 'UNKNOWN': 13}; depth=21: {'SAT': 0, 'UNSAT': 2, 'UNKNOWN': 14}; depth=22: {'SAT': 0, 'UNSAT': 8, 'UNKNOWN': 0}; depth=23: {'SAT': 0, 'UNSAT': 16, 'UNKNOWN': 0}
+[  3960s] END templates=53

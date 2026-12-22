@@ -1,6 +1,10 @@
 import ConjectureProofs.Combinators.Defs
 import ConjectureProofs.Combinators.S3
 import ConjectureProofs.Combinators.S4.Main
+import ConjectureProofs.Combinators.S4.Witness16
+import ConjectureProofs.Combinators.S3Witness22
+import ConjectureProofs.Combinators.Min.Main
+import ConjectureProofs.Combinators.MinWitness
 import ConjectureProofs.Combinators.Check
 import ConjectureProofs.IteratedHarmonic.Basic
 import ConjectureProofs.IteratedHarmonic.ThreeAdic

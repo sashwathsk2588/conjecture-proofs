@@ -1,0 +1,9 @@
+{"module": "S3.Part0", "rc": 0, "killed": false, "wall": 26.4, "user": 21.37, "sys": 8.06, "maxrss_gb": 5.95, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.2}
+{"module": "S3.Part1", "rc": 0, "killed": false, "wall": 16.6, "user": 20.77, "sys": 6.32, "maxrss_gb": 5.95, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.15}
+{"module": "S3.Def", "rc": 0, "killed": false, "wall": 7.7, "user": 5.87, "sys": 6.32, "maxrss_gb": 5.47, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 0.66}
+{"module": "S3.Check0", "rc": 0, "killed": false, "wall": 12.3, "user": 11.01, "sys": 6.53, "maxrss_gb": 5.82, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.05}
+{"module": "S3.Check1", "rc": 0, "killed": false, "wall": 22.1, "user": 20.56, "sys": 6.73, "maxrss_gb": 6.27, "peak_footprint_gb": 0.28, "polled_peak_footprint_gb": 1.49}
+{"module": "S3.Check2", "rc": 0, "killed": false, "wall": 25.8, "user": 24.09, "sys": 6.91, "maxrss_gb": 6.34, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.56}
+{"module": "S3.Check3", "rc": 0, "killed": false, "wall": 22.6, "user": 20.76, "sys": 6.64, "maxrss_gb": 6.2, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.42}
+{"module": "S3.Check4", "rc": 0, "killed": false, "wall": 13.7, "user": 12.18, "sys": 6.6, "maxrss_gb": 6.3, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 1.51}
+{"module": "S3", "rc": 0, "killed": false, "wall": 7.8, "user": 7.04, "sys": 6.5, "maxrss_gb": 5.5, "peak_footprint_gb": 0.29, "polled_peak_footprint_gb": 0.68}

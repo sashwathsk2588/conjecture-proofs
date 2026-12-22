@@ -1,0 +1,21 @@
+starts 1728 explored 80724
+16 64
+    X X X (X (X X) X (X X) X) X X X b b c
+    X X X (X (X X) X (X X) X) X X X c b a
+    X X X (X (X X) X (X X) X) X X X b c a
+    X X X (X (X X) X (X X) X) X X X b a b
+17 240
+    X (X X) X (X X) X (X X X) (X X X) X b b c
+    X X X (X (X X) X (X X) X) X X X b b c X
+    X (X X X (X (X X) X (X X) X) X X X b b c)
+    X (X X) X (X X) X (X X X) (X X X) X c b a
+18 636
+    X (X X) X (X X) X (X X X) (X X X) X b b c X
+    X (X (X X) X (X X) X (X X X) (X X X) X b b c)
+    X X X (X (X X) X (X X) X) X X X b b c X X
+    X (X X X (X (X X) X (X X) X) X X X b b c X)
+19 1165
+    X (X X) X (X X) X (X X X) (X X X) X b b c X X
+    X (X (X X) X (X X) X (X X X) (X X X) X b b c X)
+    X (X (X X) X (X X) X (X X X) (X X X) X b b c) X
+    X (X (X (X X) X (X X) X (X X X) (X X X) X b b c))

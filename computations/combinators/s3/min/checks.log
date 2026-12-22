@@ -1,0 +1,17 @@
+$ python3 cert_check.py cert22.json
+OK: start has 22 leaves; 17 rewrite steps, each verified as one S3 contraction at the stated position;
+    the final term contains the subterm b (Q^3 b) at position 'RRRRRRRRRR' (b (Q^n b) diverges: PROOF.md Lemma 4)
+$ python3 cert_check.py --mutation-test cert22.json
+7 corrupted certificates tried, 0 accepted
+$ python3 schema_check.py cert22_all.json
+OK: 11 certificates, 11 distinct start terms, start sizes [22] leaves;
+$ python3 schema_check.py --mutation-test cert22_all.json
+mutation test: 148 corrupted certificates, 148 rejected, 0 accepted
+$ python3 cert_check.py cert_bb_n4.json
+OK: start has 26 leaves; 18 rewrite steps ... contains b (Q^4 b)
+$ python3 validate_plain.py <s3enum> 2400 14 30 5
+validated 2400 random terms of 14..30 leaves (plain-rewriting step counts up to 24), 0 skipped (plain rewriting over cap); all normal forms identical
+$ python3 validate_plain.py <s3enum> 3000 10 22 3
+validated 3000 random terms of 10..22 leaves (plain-rewriting step counts up to 14), 0 skipped (plain rewriting over cap); all normal forms identical
+$ s3enum 16 13 100000 OUT 20000000 5000000      (different store/stream split: K = 13)
+size 16: terms 9694845 normalise 9694845 loop 0 over_budget 0 other 0 unevaluated 0

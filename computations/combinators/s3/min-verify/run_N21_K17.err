@@ -1,0 +1,39 @@
+t=0s size 1
+t=0s size 2
+t=0s size 3
+t=0s size 4
+t=0s size 5
+t=0s size 6
+t=0s size 7
+t=0s size 8
+t=0s size 9
+t=0s size 10
+t=0s size 11
+t=0s size 12
+t=0s size 13
+t=0s size 14
+t=0s size 15
+t=1s size 16
+t=4s size 17
+t=6s size 18
+t=13s size 19
+t=43s size 20
+t=169s size 21
+      169.65 real       303.68 user         1.21 sys
+          2161983488  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              157828  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              154673  involuntary context switches
+        829536122382  instructions retired
+       1084751743366  cycles elapsed
+          2261813264  peak memory footprint
