@@ -18,5 +18,11 @@ import ConjectureProofs.IteratedHarmonic.Cover5and13
 import ConjectureProofs.IteratedHarmonic.Headline
 import ConjectureProofs.IteratedHarmonic.HeadlineBig
 import ConjectureProofs.IteratedHarmonic.Check
+import ConjectureProofs.Rewriting.OneRule
+import ConjectureProofs.Rewriting.Counters
+import ConjectureProofs.Rewriting.Arctic
+import ConjectureProofs.Rewriting.DPMeasure
+import ConjectureProofs.Rewriting.Termination
+import ConjectureProofs.Rewriting.Check
 
 /-! Root module. Results are added under `ConjectureProofs/`. -/

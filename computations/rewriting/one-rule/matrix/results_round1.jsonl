@@ -1,0 +1,10 @@
+{"spec": "arctic_dp:r:3:2:2", "vars": 13651, "clauses": 40713, "seconds": 0.1, "pairs": 11, "result": "SAT", "file": "model_arctic_dp_r_3_2_2.json", "strict": [false, false, false, true, false, false, false, false, false, false, false]}
+{"spec": "dp:r:3:2:2", "vars": 15899, "clauses": 52376, "seconds": 2.5, "pairs": 11, "result": "SAT", "file": "model_dp_r_3_2_2.json", "strict": [false, false, false, true, false, false, false, false, false, false, false]}
+{"spec": "arctic_dp:f:3:2:2", "vars": 16925, "clauses": 50563, "seconds": 4.8, "pairs": 3, "result": "UNSAT"}
+{"spec": "arctic_dp:r:3:2:3", "vars": 58167, "clauses": 173997, "seconds": 2.6, "pairs": 11, "result": "SAT", "file": "model_arctic_dp_r_3_2_3.json", "strict": [false, false, false, true, false, false, false, false, false, false, false]}
+{"spec": "dp:r:3:2:3", "vars": 32653, "clauses": 107963, "seconds": 20.6, "pairs": 11, "result": "SAT", "file": "model_dp_r_3_2_3.json", "strict": [false, false, false, true, false, false, false, false, false, false, false]}
+{"spec": "direct:r:3:2:2", "vars": 11202, "clauses": 36988, "seconds": 48.3, "pairs": 0, "result": "UNSAT"}
+{"spec": "direct:f:3:2:2", "vars": 16554, "clauses": 54834, "seconds": 60.3, "pairs": 0, "result": "UNSAT"}
+{"spec": "dp:f:3:2:2", "vars": 18554, "clauses": 61420, "seconds": 102.4, "pairs": 3, "result": "UNSAT"}
+{"spec": "arctic_dp:r:3:3:2", "vars": 36378, "clauses": 108680, "seconds": 0.4, "pairs": 11, "result": "SAT", "file": "model_arctic_dp_r_3_3_2.json", "strict": [false, false, false, true, false, false, false, false, false, false, false]}
+{"spec": "arctic_dp:f:3:2:3", "vars": 74261, "clauses": 222355, "seconds": 163.2, "pairs": 3, "result": "UNSAT"}

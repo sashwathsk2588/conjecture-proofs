@@ -1,0 +1,20 @@
+{"spec": "direct:r:R2:2:2", "vars": 17842, "clauses": 59052, "seconds": 66.6, "pairs": 0, "result": "UNSAT"}
+{"spec": "direct:f:R2:2:2", "vars": 22770, "clauses": 75476, "seconds": 114.7, "pairs": 0, "result": "UNSAT"}
+{"spec": "direct:r:R2:4:2", "result": "NOT_STARTED"}
+{"spec": "direct:f:R2:4:3", "result": "NOT_STARTED"}
+{"spec": "direct:r:R2:4:3", "result": "NOT_STARTED"}
+{"spec": "direct:f:R2:5:2", "result": "NOT_STARTED"}
+{"spec": "direct:r:R2:5:2", "result": "NOT_STARTED"}
+{"spec": "direct:f:R2:5:3", "result": "NOT_STARTED"}
+{"spec": "direct:r:R2:5:3", "result": "NOT_STARTED"}
+{"spec": "direct:f:R2:6:2", "result": "NOT_STARTED"}
+{"spec": "direct:r:R2:6:2", "result": "NOT_STARTED"}
+{"spec": "chain:f:R2:0:45", "result": "TIMEOUT", "seconds": 160}
+{"spec": "chain:r:R2:0:45", "result": "TIMEOUT", "seconds": 160}
+{"spec": "direct:f:R2:2:3", "result": "TIMEOUT", "seconds": 160}
+{"spec": "direct:r:R2:2:3", "result": "TIMEOUT", "seconds": 160}
+{"spec": "direct:f:R2:3:2", "result": "TIMEOUT", "seconds": 160}
+{"spec": "direct:r:R2:3:2", "result": "TIMEOUT", "seconds": 160}
+{"spec": "direct:f:R2:3:3", "result": "TIMEOUT", "seconds": 160}
+{"spec": "direct:r:R2:3:3", "result": "TIMEOUT", "seconds": 93}
+{"spec": "direct:f:R2:4:2", "result": "TIMEOUT", "seconds": 45}
