@@ -1,0 +1,9 @@
+{"spec": "chain:r:R2:0:100", "result": "STUCK", "steps": 2, "remaining": [["3231", "3132"], ["3231", "32"], ["32231", "3132"], ["32231", "32"], ["31231", "3132"], ["31231", "32"]], "file": "chain_r_R2_0.json"}
+{"spec": "chain:r:R2:2:200", "result": "STUCK", "steps": 2, "remaining": [["3231", "3132"], ["3231", "32"], ["32231", "3132"], ["32231", "32"], ["31231", "3132"], ["31231", "32"]], "file": "chain_r_R2_2.json"}
+{"spec": "chain:f:R2:2:200", "result": "STUCK", "steps": 0, "remaining": [["1323", "132"], ["13223", "1313"], ["13223", "13"]], "file": "chain_f_R2_2.json"}
+{"spec": "chain:f:R2:5:400", "result": "STUCK", "steps": 0, "remaining": [["1323", "132"], ["13223", "1313"], ["13223", "13"]], "file": "chain_f_R2_5.json"}
+{"spec": "chain:f:R2:6:400", "result": "STUCK", "steps": 0, "remaining": [["1323", "132"], ["13223", "1313"], ["13223", "13"]], "file": "chain_f_R2_6.json"}
+{"spec": "direct:f:R2:2:3", "result": "TIMEOUT", "seconds": 455}
+{"spec": "direct:f:R2:3:2", "result": "TIMEOUT", "seconds": 455}
+{"spec": "direct:r:R2:3:2", "result": "TIMEOUT", "seconds": 455}
+{"spec": "direct:r:R2:2:3", "result": "TIMEOUT", "seconds": 456}
